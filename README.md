@@ -2,7 +2,7 @@
 
 每天 09:00 自动巡查全网 AI Token 免费额度、限免活动、降价与下线，整理成日报并发布为静态网站。
 
-**在线访问：** <https://maoyoutang888.github.io/ai-token-daily/>
+**在线访问：** <https://dailytokenshow.com/>
 
 ## 内容
 
