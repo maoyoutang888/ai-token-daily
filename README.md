@@ -1,23 +1,25 @@
-# AI Token 优惠日报
+# Daily Token Show
 
-每天 09:00 自动巡查全网 AI Token 免费额度、限免活动、降价与下线，整理成日报并发布为静态网站。
+**AI token deals, tracked daily.** Free tiers, limited-time token offers, price cuts and shutdowns — scanned every morning and published as a static site.
 
-**在线访问：** <https://dailytokenshow.com/>
+**Live site:** <https://dailytokenshow.com/> · 中文版：<https://dailytokenshow.com/?lang=zh>
 
-## 内容
+## What's on the site
 
-- **当前仍有效**：13 个渠道的免费额度、门槛与官方入口
-- **近期截止**：临期活动倒计时（按浏览器本地日期实时计算）
-- **历史日报**：按日期倒序，每期含「临近到期 / 新增优惠 / 缩水下线 / 今日建议」
+- **Current offers** — live free tiers and quotas by provider, with signup requirements and a direct link to the official entry point
+- **Upcoming deadlines** — countdowns for limited-time offers and shutdowns
+- **Daily history** — every daily report, newest first: expiring items, new offers, shrinkages/retirements and a suggested action
 
-## 数据来源
+The interface is bilingual. English is the default; use the **EN / 中文** switch in the header. Your choice is remembered, and `?lang=zh` / `?lang=en` links work for sharing.
 
-- [289847729/free-ai-tokens](https://github.com/289847729/free-ai-tokens)（每日实测，含过期辟谣）
-- [jiuyuan233/wool-gathering](https://github.com/jiuyuan233/wool-gathering)（活动聚合）
-- [KJAI123/free-ai-tokens](https://github.com/KJAI123/free-ai-tokens)（结构化数据集）
+## Data sources
 
-本仓库只做公开信息汇总，不代为注册、领券或调用 API。信息以各平台官方页面为准；领取前请留意实名、绑卡与自动续费条款。标注「待核实」的条目请以控制台为准。
+- [289847729/free-ai-tokens](https://github.com/289847729/free-ai-tokens) — daily hands-on tracker (expiry checks and debunks)
+- [jiuyuan233/wool-gathering](https://github.com/jiuyuan233/wool-gathering) — community deal aggregator
+- [KJAI123/free-ai-tokens](https://github.com/KJAI123/free-ai-tokens) — structured dataset
 
-## 自动更新
+This repository only summarizes public information. It never signs up, claims offers or calls APIs on your behalf. Always confirm details on the vendor page — and check real-name, card and auto-renew terms before claiming. Items marked "Quota unverified" / 「待核实」 are not confirmed by the vendor.
 
-每天 09:00 由本机定时任务写入 `digest.json` 后重建站点并发布到本仓库；页面每 25 秒检查一次 `data.json`，更新后自动重绘，无需刷新。
+## How it updates
+
+A local scheduled job runs at 9:00 AM Beijing time, writes a new episode into `digest.json` (Chinese and English fields), rebuilds the static site, and publishes changed files to this repository's `main` branch. GitHub Pages serves the site. The page polls `data.json` every 25 seconds and re-renders automatically when a new report lands — no refresh needed.
