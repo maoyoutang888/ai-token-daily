@@ -112,7 +112,7 @@
     var busy = false;
 
     function check() {
-      if (busy) return;
+      if (busy || document.hidden) return;
       busy = true;
       fetch('/data.json?ts=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { return r.ok ? r.json() : null; })
@@ -123,7 +123,8 @@
         .catch(function () { busy = false; });
     }
 
-    setInterval(check, 25000);
+    // 60 秒一次、标签页隐藏时暂停：既能及时发现新一期，也不把访问数据刷高。
+    setInterval(check, 60000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
   }
 
