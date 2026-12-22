@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Token 优惠日报 · 每天自动巡查免费额度与限免</title>
+  <meta name="description" content="每天 09:00 自动巡查全网 AI Token 免费额度、限免活动、降价与下线；当前仍有效的优惠、近期截止倒计时与历史日报一页看完。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M32 13l14 19-14 19-14-19z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <div class="brand"><span class="logo" aria-hidden="true">◆</span><span>AI Token 优惠日报</span></div>
+          <button id="reload" class="ghost-btn" type="button">刷新</button>
+        </div>
+        <h1>每天 09:00，替你盯着全网 AI Token 羊毛</h1>
+        <p class="lede">免费额度、限免活动、降价与下线，一页看完。所有条目来自每日实测与官方口径，不确定的会明确标「待核实」。</p>
+        <div class="hero-meta"><span id="hero-meta">正在读取数据…</span></div>
+        <div class="stats" id="stats" aria-label="数据概览"></div>
+      </div>
+    </header>
+
+    <nav class="anchor-nav" aria-label="页面导航">
+      <div class="wrap">
+        <a href="#active">当前有效</a>
+        <a href="#deadlines">近期截止</a>
+        <a href="#history">历史日报</a>
+      </div>
+    </nav>
+
+    <main class="wrap">
+      <section id="active" class="section">
+        <div class="section-head">
+          <div class="section-title">
+            <h2>当前仍有效</h2>
+            <span class="pill" id="active-count">—</span>
+          </div>
+          <p class="section-sub">按渠道列出免费额度与门槛；来源链接直达官方入口。</p>
+        </div>
+        <div class="toolbar">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="搜索渠道、额度或关键词，如 OpenRouter / 每天 200 次 / 免绑卡" autocomplete="off">
+          </label>
+          <span class="search-hint" id="search-hint"></span>
+        </div>
+        <div class="offer-grid" id="offers"></div>
+        <p class="empty" id="offers-empty" hidden>没有匹配的优惠，换个关键词试试。</p>
+      </section>
+
+      <section id="deadlines" class="section">
+        <div class="section-head">
+          <div class="section-title">
+            <h2>近期截止</h2>
+            <span class="pill" id="deadline-count">—</span>
+          </div>
+          <p class="section-sub">倒计时按浏览器本地日期计算；标「随时可能下线」的没有公布固定日期。</p>
+        </div>
+        <ol class="deadline-list" id="deadlines-list"></ol>
+      </section>
+
+      <section id="history" class="section">
+        <div class="section-head">
+          <div class="section-title">
+            <h2>历史日报</h2>
+            <span class="pill" id="history-count">—</span>
+          </div>
+          <p class="section-sub">按日期倒序；最新一期默认展开，点标题可收起。</p>
+        </div>
+        <div class="history-list" id="history-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand"><span class="logo small" aria-hidden="true">◆</span> AI Token 优惠日报</div>
+            <p>每日 09:00 自动巡查，结果写入 <code>digest.json</code> 后本页自动重建。信息仅供个人选型参考，以各平台官方页面为准；领取前请留意实名、绑卡与自动续费条款。</p>
+          </div>
+          <div>
+            <h3>数据来源</h3>
+            <ul class="footer-links">
+              <li><a href="https://github.com/289847729/free-ai-tokens" target="_blank" rel="noopener noreferrer">289847729/free-ai-tokens</a>（每日实测）</li>
+              <li><a href="https://github.com/jiuyuan233/wool-gathering" target="_blank" rel="noopener noreferrer">jiuyuan233/wool-gathering</a>（活动聚合）</li>
+              <li><a href="https://github.com/KJAI123/free-ai-tokens" target="_blank" rel="noopener noreferrer">KJAI123/free-ai-tokens</a>（结构化数据集）</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>本页只做信息汇总，不代为注册、领券或调用 API。</span>
+          <span id="footer-updated"></span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="noscript">此页面需要启用 JavaScript 才能展示数据。数据文件位于同目录 <code>digest.json</code>。</div></noscript>
+
+  <script src="./data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
