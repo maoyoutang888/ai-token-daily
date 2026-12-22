@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Token 优惠日报 — 历史日报</title>
+    <link>https://dailytokenshow.com/zh/reports/</link>
+    <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 22 Dec 2026 03:45:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-22</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-22/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 03:30:00 GMT</pubDate>
+      <description>先试 GrexLabs：不用注册、不用 Key，21 个 :free 模型（含 kimi-k4:free、deepseek-v4:free），是今天最值得验证的新渠道。 (到 4 · 新增 3 · 缩水 6)</description>
+    </item>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-21</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-21/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>免费池正在随时收缩：把 Openference 的 DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31，最稳）和 xKiro 的 Ember/Savant 先用掉；Groq 降到每天 100 次，从主力路由降级为备用。 (到 2 · 新增 0 · 缩水 5)</description>
+    </item>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-20</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-20/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-20/</guid>
+      <pubDate>Sun, 20 Dec 2026 02:30:00 GMT</pubDate>
+      <description>优先试 BlockRun 新放开的 4 个免注册、免 Key 的 $0 模型（nemotron-3-super-120b 等），顺便试 OpenRouter 新上的 intellect-4:free。 (到 2 · 新增 2 · 缩水 5)</description>
+    </item>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-19</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-19/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:44:00 GMT</pubDate>
+      <description>BlockRun 不用注册、不用 Key，今天就能试那 2 个标可用的 $0 模型（nemotron-3-ultra-550b、laguna-xs-2.1）。 (到 3 · 新增 2 · 缩水 5)</description>
+    </item>
+  </channel>
+</rss>
