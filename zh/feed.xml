@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:10:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-23</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-23/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 02:10:00 GMT</pubDate>
+      <description>先领 Inferaft：免绑卡、每天 500 万 Tokens 到 2027-03-30（仅 DeepSeek V4.1 Flash），是今天最持久的免费额度；xKiro 与 Coarena 的免费池在缩，顺手把旧的 Ember / Coarena 免费模型用掉。 (到 4 · 新增 4 · 缩水 5)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-22</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-22/</link>
