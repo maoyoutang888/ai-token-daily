@@ -1,7 +1,141 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:45:00+08:00",
+  "updatedAt": "2026-12-23T10:10:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T10:10:00+08:00",
+      "expiring": [
+        {
+          "item": "智谱 GLM-5.3-Flash 五折（套餐抵扣减半）",
+          "itemEn": "Zhipu GLM-5.3-Flash 50% off (plan usage halved)",
+          "deadline": "2026-12-24",
+          "note": "明天结束",
+          "noteEn": "Ends tomorrow",
+          "source": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision"
+        },
+        {
+          "item": "Inception Mercury API 关停",
+          "itemEn": "Inception Mercury API shuts down",
+          "deadline": "2026-12-28",
+          "note": "1 亿免费额度须在关停前用完",
+          "noteEn": "Use up the 100M free tokens before the shutdown",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "七牛云 Conatus / 微信 AI 小程序 / 腾讯云 TokenHub / SCNet MaaS / Openference 两个免费模型",
+          "itemEn": "Qiniu Conatus / WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / two Openference free models",
+          "deadline": "2026-12-31",
+          "note": "领取或免费窗口均到 12-31",
+          "noteEn": "Claim or free windows all end Dec 31",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Ember 1.1 / SubQ Savant 1.4（免费窗口已过）",
+          "itemEn": "Ember 1.1 / SubQ Savant 1.4 (free window over)",
+          "deadline": "随时可能下线",
+          "note": "Zen 仍有两个入口；xKiro 的 Ember 今日退出、Savant 仍在；OpenRouter / Kilo 的 Ember 未回归",
+          "noteEn": "Zen still lists both; xKiro dropped Ember today while Savant remains; OpenRouter and Kilo still have no Ember",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "Inferaft",
+          "quota": "免套餐、免绑卡；每日 500 万 Tokens（输入+输出合计，00:00 UTC 重置，任意 5 小时上限 200 万，2 并发），仅限 DeepSeek V4.1 Flash，至 2027-03-30",
+          "quotaEn": "No plan or card required; 5M tokens/day (input + output combined, resets 00:00 UTC; max 2M in any 5-hour window; 2 concurrent), DeepSeek V4.1 Flash only, through Mar 30, 2027",
+          "validity": "至 2027-03-30",
+          "validityEn": "Through Mar 30, 2027",
+          "gate": "免套餐、免绑卡",
+          "gateEn": "No plan, no card",
+          "note": "OpenAI 兼容 https://inferaft.com/v1，试用模型 deepseek-v4.1-flash；/v1/models 需 Key，实时列表未核实；其余模型须付费套餐/额度；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://inferaft.com/v1; try deepseek-v4.1-flash; /v1/models needs a key and the live list is unverified; other models need a paid plan or credits; shared API proxy, do not send sensitive content",
+          "source": "https://inferaft.com/v1"
+        },
+        {
+          "name": "Plugsky",
+          "quota": "Free 档 $0、免绑卡；新账号（2026-11-02 起）每日 100 次请求 / 50,000 Tokens，30 RPM、1 并发，单请求输入 ≤32K / 输出 ≤2K；47 个模型中免费档 2 个：plugsky-micro、plugsky-lite",
+          "quotaEn": "Free tier $0, no card required; new accounts (since Nov 2, 2026): 100 requests and 50,000 tokens/day, 30 RPM, 1 concurrent, input ≤32K / output ≤2K per request; 2 of 47 models on the free tier: plugsky-micro, plugsky-lite",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "免绑卡",
+          "gateEn": "No card required",
+          "note": "OpenAI 兼容 https://api.plugsky.com/v1；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.plugsky.com/v1; shared API proxy, do not send sensitive content",
+          "source": "https://api.plugsky.com/v1"
+        },
+        {
+          "name": "cheapllm.shop",
+          "quota": "qwen4-35b-a3b 免费、无每小时上限、免绑卡（每账号最多 4 并发，1M 上下文，支持图文）；DeepSeek 两款已改为仅预付额度付费、无免费档",
+          "quotaEn": "qwen4-35b-a3b free with no hourly cap, no card required (up to 4 concurrent per account, 1M context, text + image); the two DeepSeek models are now prepaid-only with no free tier",
+          "validity": "官方称可随时限流或撤下",
+          "validityEn": "Vendor may rate-limit or pull it at any time",
+          "gate": "免绑卡；禁转售/共享代理",
+          "gateEn": "No card; no resale or shared proxies",
+          "note": "OpenAI 兼容 https://cheapllm.shop/v1（另支持 Anthropic /v1/messages）；旧「DeepSeek 每小时免费额度」口径已过期，勿再照抄；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://cheapllm.shop/v1 (also Anthropic /v1/messages); the old “free hourly DeepSeek quota” claim is expired — do not repeat it; shared API proxy, do not send sensitive content",
+          "source": "https://cheapllm.shop/v1"
+        },
+        {
+          "name": "Hanzo AI",
+          "quota": "注册送少量免费额度；554 个模型中标 free 的聊天模型在列（hanzo/zen、zen-coder、zen-vl、nvidia/nemotron-3-ultra-550b-a55b 等）；免费额度数字官方未公布（待核实）",
+          "quotaEn": "Small free credit on signup; 554 models, with free-labelled chat models listed (hanzo/zen, zen-coder, zen-vl, nvidia/nemotron-3-ultra-550b-a55b and more); the free-quota amount is not published by the vendor (unverified)",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "需注册；免费额度未核实",
+          "gateEn": "Signup required; free quota unverified",
+          "note": "OpenAI 兼容 https://api.hanzo.ai/v1；第三方 12-22 称免费 API 已取消、转按量付费，与实时列表口径冲突，以控制台到账为准、未核实前勿充值；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.hanzo.ai/v1; a third party reported on Dec 22 that the free API was cancelled and moved to metered billing, conflicting with the live list — check what actually lands in the console and do not top up before verifying; shared API proxy, do not send sensitive content",
+          "source": "https://api.hanzo.ai/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "OpenRouter / Kilo 免费池一出一进（均仍 15 个）",
+          "itemEn": "OpenRouter / Kilo free pools swap one for one (still 15 each)",
+          "detail": "OpenRouter：scaledown/toolcall-fast:free 退出、particle-ai/particle-1:free 回归，全库 488 → 487；Kilo：同步同一出一进，全库仍 478",
+          "detailEn": "OpenRouter: scaledown/toolcall-fast:free out, particle-ai/particle-1:free back; catalog 488 → 487. Kilo: the same swap; catalog still 478",
+          "source": "https://openrouter.ai/models?max_price=0"
+        },
+        {
+          "item": "xKiro 缩水：$0 模型 43 → 42",
+          "itemEn": "xKiro shrinks: $0 models 43 → 42",
+          "detail": "全库 145 → 144；meta/muse-ember-1.1:free 今日退出实时列表，subquadratic/subq-savant-1.4:free 仍在",
+          "detailEn": "Catalog 145 → 144; meta/muse-ember-1.1:free left the live list today; subquadratic/subq-savant-1.4:free remains",
+          "source": "https://api.xkiro.com/v1"
+        },
+        {
+          "item": "Coarena 免费池 7 → 4 个 $0 模型",
+          "itemEn": "Coarena free pool: 7 → 4 $0 models",
+          "detail": "目录 10 → 7；原 deepseek-v4-1-flash-1017、glm-5-3-free、recursive-flint-v1-1-free 已不在实时列表，余 gpt-6-1-sol、gpt-6-1-terra、gpt-6-2-sol、gpt-6-luna",
+          "detailEn": "Catalog 10 → 7; deepseek-v4-1-flash-1017, glm-5-3-free and recursive-flint-v1-1-free are no longer listed; remaining $0 IDs: gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-sol, gpt-6-luna",
+          "source": "https://coarena.ai/api/v1"
+        },
+        {
+          "item": "BlockRun 可用 $0 模型 4 → 2 个",
+          "itemEn": "BlockRun usable $0 models 4 → 2",
+          "detail": "全库 124 → 126，$0 仍 9 个；标 available:true 的仅剩 nvidia/nemotron-3-ultra-550b、poolside/laguna-xs-2.1",
+          "detailEn": "Catalog 124 → 126, $0 still 9; only nvidia/nemotron-3-ultra-550b and poolside/laguna-xs-2.1 are marked available:true",
+          "source": "https://blockrun.ai/api/v1"
+        },
+        {
+          "item": "其他变动",
+          "itemEn": "Other moves",
+          "detail": "Openference 69 → 78（免费池仍 3 个）；Vaaya 346 → 350（免费 ID 仍 9 个）；Vercel 566 → 570（$0 聊天路由仍 6 个）；Requesty 838 → 840（$0 仍 4 个）；LLM7.io 92 → 91（免费档仍 6 个）；Novita 目录接口连续 19 天 503",
+          "detailEn": "Openference 69 → 78 (free pool still 3); Vaaya 346 → 350 (still 9 free IDs); Vercel 566 → 570 (still 6 $0 chat routes); Requesty 838 → 840 (still 4 $0); LLM7.io 92 → 91 (still 6 on the free tier); Novita’s catalogue endpoint has returned 503 for 19 straight days",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "先领 Inferaft：免绑卡、每天 500 万 Tokens 到 2027-03-30（仅 DeepSeek V4.1 Flash），是今天最持久的免费额度；xKiro 与 Coarena 的免费池在缩，顺手把旧的 Ember / Coarena 免费模型用掉。",
+      "actionEn": "Claim Inferaft first: no card, 5M tokens/day through Mar 30, 2027 (DeepSeek V4.1 Flash only) — today’s longest-lasting free quota. xKiro and Coarena free pools are shrinking, so use up the old Ember / Coarena models while they last.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://inferaft.com/v1",
+        "https://api.plugsky.com/v1",
+        "https://cheapllm.shop/v1",
+        "https://api.hanzo.ai/v1"
+      ]
+    },
     {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T11:30:00+08:00",
@@ -388,21 +522,21 @@
       "name": "OpenRouter :free",
       "quota": "15 个免费模型",
       "terms": "未充值每天 50 次请求（累计充值 ≥10 credits 后 1,000 次/天）；20 RPM",
-      "note": "新进 prime-intellect/intellect-4:free、scaledown/toolcall-fast:free、z-ai/glm-5.3:free 等",
+      "note": "12-23 一出一进：scaledown/toolcall-fast:free 退出、particle-ai/particle-1:free 回归；含 prime-intellect/intellect-4:free、z-ai/glm-5.3:free 等",
       "source": "https://openrouter.ai/models?max_price=0",
       "quotaEn": "15 free models",
       "termsEn": "50 requests/day with no top-up (1,000/day after ≥10 credits purchased); 20 RPM",
-      "noteEn": "New: prime-intellect/intellect-4:free, scaledown/toolcall-fast:free, z-ai/glm-5.3:free and more"
+      "noteEn": "Dec 23 swap: scaledown/toolcall-fast:free out, particle-ai/particle-1:free back; includes prime-intellect/intellect-4:free, z-ai/glm-5.3:free and more"
     },
     {
       "name": "Kilo Gateway",
       "quota": "15 个免费入口",
       "terms": "匿名免注册、免 Key，每 IP 200 次/小时",
-      "note": "含 reflection/beam-contributor、stealth/glyph-cluster、scaledown/toolcall-fast:free 等",
+      "note": "12-23 同步一出一进（toolcall-fast 退出、particle-1 回归）；含 reflection/beam-contributor、stealth/glyph-cluster 等",
       "source": "https://api.kilo.ai/api/gateway",
       "quotaEn": "15 free entry points",
       "termsEn": "Anonymous — no signup, no key; 200 requests/hour per IP",
-      "noteEn": "Includes reflection/beam-contributor, stealth/glyph-cluster, scaledown/toolcall-fast:free and more"
+      "noteEn": "The same Dec 23 swap (toolcall-fast out, particle-1 back); includes reflection/beam-contributor, stealth/glyph-cluster and more"
     },
     {
       "name": "OpenCode Zen",
@@ -426,13 +560,13 @@
     },
     {
       "name": "xKiro AI",
-      "quota": "43 个 $0 模型",
+      "quota": "42 个 $0 模型",
       "terms": "免费模型每日 500K tokens（Telegram 验证后 1M/天），30 RPM 量级（以控制台为准）",
-      "note": "含 qwen/qwen3.8-max:free、meta/muse-ember-1.1:free、subquadratic/subq-savant-1.4:free；原 deepseek/glm flash 免费 ID 于 12-21 退出",
+      "note": "含 qwen/qwen3.8-max:free、subquadratic/subq-savant-1.4:free；meta/muse-ember-1.1:free 于 12-23 退出",
       "source": "https://api.xkiro.com/v1",
-      "quotaEn": "43 $0 models",
+      "quotaEn": "42 $0 models",
       "termsEn": "Free models: 500K tokens/day (1M/day after Telegram verification), around 30 RPM (check the console)",
-      "noteEn": "Includes qwen/qwen3.8-max:free, meta/muse-ember-1.1:free and subquadratic/subq-savant-1.4:free; the old deepseek/glm flash free IDs were removed on Dec 21"
+      "noteEn": "Includes qwen/qwen3.8-max:free, subquadratic/subq-savant-1.4:free; meta/muse-ember-1.1:free left the live list on Dec 23"
     },
     {
       "name": "Requesty",
@@ -477,13 +611,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，4 个标 available:true",
+      "quota": "9 个 $0 模型，2 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b、nemotron-3.5-lightning、poolside/laguna-xs-2.1；可用性每日波动",
+      "note": "可用：nemotron-3-ultra-550b、poolside/laguna-xs-2.1；可用性每日波动",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models, 4 marked available:true",
+      "quotaEn": "9 $0 models, 2 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b, nemotron-3.5-lightning, poolside/laguna-xs-2.1; availability fluctuates daily"
+      "noteEn": "Available: nemotron-3-ultra-550b, poolside/laguna-xs-2.1; availability fluctuates daily"
     },
     {
       "name": "GrexLabs",
@@ -507,13 +641,53 @@
     },
     {
       "name": "Coarena",
-      "quota": "每日 $5 模型用量；7 个 $0 模型",
+      "quota": "每日 $5 模型用量；4 个 $0 模型",
       "terms": "30 RPM / 2 并发；免绑卡",
-      "note": "提示词可能被存储用于 arena 数据，禁发敏感内容；额度以控制台为准",
+      "note": "模型目录 10 → 7，原 DeepSeek / GLM / Flint 免费 ID 已下线；提示词可能被存储用于 arena 数据，禁发敏感内容；额度以控制台为准",
       "source": "https://coarena.ai/api/v1",
-      "quotaEn": "$5 of model usage/day; 7 $0 models",
+      "quotaEn": "$5 of model usage/day; 4 $0 models",
       "termsEn": "30 RPM / 2 concurrent; no card required",
-      "noteEn": "Prompts may be stored for arena data — do not send sensitive content; quota subject to the console"
+      "noteEn": "Catalog 10 → 7; the old DeepSeek / GLM / Flint free IDs are gone; prompts may be stored for arena data — do not send sensitive content; quota subject to the console"
+    },
+    {
+      "name": "Inferaft",
+      "quota": "每日 500 万 Tokens（仅 DeepSeek V4.1 Flash），至 2027-03-30",
+      "quotaEn": "5M tokens/day (DeepSeek V4.1 Flash only), through Mar 30, 2027",
+      "terms": "免套餐、免绑卡；输入+输出合计，00:00 UTC 重置；任意 5 小时上限 200 万，2 并发",
+      "termsEn": "No plan, no card; input + output combined, resets 00:00 UTC; max 2M in any 5-hour window, 2 concurrent",
+      "note": "OpenAI 兼容 inferaft.com/v1；/v1/models 需 Key、实时列表未核实；其余模型须付费套餐/额度",
+      "noteEn": "OpenAI-compatible at inferaft.com/v1; /v1/models needs a key and the live list is unverified; other models are paid plans or credits",
+      "source": "https://inferaft.com/v1"
+    },
+    {
+      "name": "Plugsky",
+      "quota": "Free 档 $0；每日 100 次请求 / 50,000 Tokens（2 个免费模型）",
+      "quotaEn": "Free tier $0; 100 requests / 50,000 tokens/day (2 free models)",
+      "terms": "免绑卡；30 RPM、1 并发；输入 ≤32K / 输出 ≤2K；新账号（2026-11-02 起）",
+      "termsEn": "No card; 30 RPM, 1 concurrent; input ≤32K / output ≤2K; for accounts created since Nov 2, 2026",
+      "note": "OpenAI 兼容 api.plugsky.com/v1；免费模型 plugsky-micro、plugsky-lite；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.plugsky.com/v1; free models plugsky-micro, plugsky-lite; shared API proxy, do not send sensitive content",
+      "source": "https://api.plugsky.com/v1"
+    },
+    {
+      "name": "cheapllm.shop",
+      "quota": "qwen4-35b-a3b 免费、无每小时上限",
+      "quotaEn": "qwen4-35b-a3b free with no hourly cap",
+      "terms": "免绑卡；每账号最多 4 并发，1M 上下文，支持图文；官方称可随时限流或撤下",
+      "termsEn": "No card; up to 4 concurrent per account, 1M context, text + image; vendor may rate-limit or pull it at any time",
+      "note": "OpenAI 兼容 cheapllm.shop/v1（另支持 Anthropic /v1/messages）；DeepSeek 两款已改为仅预付额度付费、无免费档；禁转售/共享代理，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at cheapllm.shop/v1 (also Anthropic /v1/messages); the two DeepSeek models are now prepaid-only with no free tier; no resale or shared proxies, do not send sensitive content",
+      "source": "https://cheapllm.shop/v1"
+    },
+    {
+      "name": "Hanzo AI",
+      "quota": "注册送少量免费额度（数字未公布）；554 个模型中含 free 聊天模型",
+      "quotaEn": "Small free credit on signup (amount not published); 554 models with free-labelled chat models",
+      "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl、nvidia/nemotron-3-ultra-550b-a55b",
+      "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl, nvidia/nemotron-3-ultra-550b-a55b",
+      "note": "OpenAI 兼容 api.hanzo.ai/v1；第三方称免费 API 已取消、转按量，与实时列表冲突，以控制台到账为准、未核实前勿充值；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.hanzo.ai/v1; a third party says the free API was cancelled and moved to metered billing, conflicting with the live list — check the console and do not top up before verifying; shared API proxy, do not send sensitive content",
+      "source": "https://api.hanzo.ai/v1"
     }
   ],
   "deadlines": [
