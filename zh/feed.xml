@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:50:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-24</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-24/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:50:00 GMT</pubDate>
+      <description>先领 dl.new：免绑卡、GitHub 登录、每周 1,000 万 DeepSeek V4.1 Flash tokens（周一 UTC 重置），是今天门槛最低的新额度；OpenCode Zen 的 Savant 今日已退出，muse-ember 与 xKiro 的 Savant 趁还在尽快用掉。 (到 4 · 新增 7 · 缩水 6)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-23</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-23/</link>
