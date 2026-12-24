@@ -1,7 +1,188 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T10:10:00+08:00",
+  "updatedAt": "2026-12-24T10:50:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T10:50:00+08:00",
+      "expiring": [
+        {
+          "item": "智谱 GLM-5.3-Flash 五折（套餐抵扣减半）",
+          "itemEn": "Zhipu GLM-5.3-Flash 50% off (plan usage halved)",
+          "deadline": "2026-12-24",
+          "note": "今天结束",
+          "noteEn": "Ends today",
+          "source": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision"
+        },
+        {
+          "item": "Inception Mercury API 关停",
+          "itemEn": "Inception Mercury API shuts down",
+          "deadline": "2026-12-28",
+          "note": "1 亿免费额度须在关停前用完",
+          "noteEn": "Use up the 100M free tokens before the shutdown",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "七牛云 Conatus / 微信 AI 小程序 / 腾讯云 TokenHub / SCNet MaaS / Openference Qwen4",
+          "itemEn": "Qiniu Conatus / WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / Openference Qwen4",
+          "deadline": "2026-12-31",
+          "note": "领取或免费窗口均到 12-31",
+          "noteEn": "Claim or free windows all end Dec 31",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Ember 1.1 / SubQ Savant 1.4（免费窗口已过）",
+          "itemEn": "Ember 1.1 / SubQ Savant 1.4 (free window over)",
+          "deadline": "随时可能下线",
+          "note": "OpenCode Zen 的 Savant 今日退出、Ember 仍在；xKiro 的 Savant 仍在、Ember 未回归；OpenRouter / Kilo 无 Ember",
+          "noteEn": "OpenCode Zen dropped Savant today while Ember remains; xKiro still lists Savant but not Ember; OpenRouter and Kilo have no Ember",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "dl.new",
+          "quota": "Free 档每周 1,000 万 DeepSeek V4.1 Flash tokens（按缓存命中折算，周一 00:00 UTC 重置）；用完暂停、无超额收费",
+          "quotaEn": "Free tier: 10M DeepSeek V4.1 Flash tokens per week (counted with cache hits; resets Monday 00:00 UTC); pauses when used up, no overage charges",
+          "validity": "每周重置；未公布结束日期",
+          "validityEn": "Weekly reset; no end date published",
+          "gate": "免绑卡、GitHub 登录；一人一免费账号",
+          "gateEn": "No card; GitHub login; one free account per person",
+          "note": "OpenAI 兼容 https://api.dl.new/v1（另支持 Anthropic /anthropic）；试用 deepseek/deepseek-v4.1-flash-1214；免费档速度下限 60 tok/s",
+          "noteEn": "OpenAI-compatible at https://api.dl.new/v1 (also Anthropic /anthropic); try deepseek/deepseek-v4.1-flash-1214; free tier has a 60 tok/s speed floor",
+          "source": "https://api.dl.new/v1"
+        },
+        {
+          "name": "TokenRouter",
+          "quota": "官方模型目录 2 个模型标价 $0：deepseek/deepseek-v4.1-flash-1214-free、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "quotaEn": "2 models priced $0 in the official catalogue: deepseek/deepseek-v4.1-flash-1214-free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "免费限额 / 截止 / 是否免绑卡均未公布（未核实）",
+          "gateEn": "Free limits, deadline and card requirement are not published (unverified)",
+          "note": "OpenAI 兼容 https://api.tokenrouter.com/v1；统一 API 中转，禁发敏感内容；勿与 BYOK 网关 tokenrouter.io 混淆",
+          "noteEn": "OpenAI-compatible at https://api.tokenrouter.com/v1; shared API proxy, do not send sensitive content; do not confuse it with the BYOK gateway tokenrouter.io",
+          "source": "https://api.tokenrouter.com/v1"
+        },
+        {
+          "name": "AxForge",
+          "quota": "每 30 天 300 万免费 serverless tokens（launch offer，条款可变更）",
+          "quotaEn": "3M free serverless tokens every 30 days (launch offer, terms may change)",
+          "validity": "每 30 天；launch offer",
+          "validityEn": "Every 30 days; launch offer",
+          "gate": "⚠️ 须绑卡验证（Stripe card check，不扣款；每卡 12 个月限解锁一次）",
+          "gateEn": "⚠️ Card verification required (Stripe card check, not charged; one unlock per card per 12 months)",
+          "note": "OpenAI 兼容 https://api.axforge.ai/v1（另支持 Anthropic /v1/messages）；试用 qwen3.8-27b；/v1/models 需 Key，模型 ID 以官方文档为准",
+          "noteEn": "OpenAI-compatible at https://api.axforge.ai/v1 (also Anthropic /v1/messages); try qwen3.8-27b; /v1/models needs a key and model IDs follow the official docs",
+          "source": "https://api.axforge.ai/v1"
+        },
+        {
+          "name": "Nebius Token Factory",
+          "quota": "Builder Program 免费加入送 $25 Token Factory credit（发放后 90 天过期）",
+          "quotaEn": "Free Builder Program membership includes a $25 Token Factory credit (expires 90 days after issue)",
+          "validity": "发放后 90 天",
+          "validityEn": "90 days after issue",
+          "gate": "⚠️ 账单文档称 onboarding 须建 billing account 且需银行卡、有自动扣款机制；$25 能否免绑卡用掉未核实",
+          "gateEn": "⚠️ Billing docs say onboarding requires a billing account with a card and auto-charge; whether the $25 can be used without a card is unverified",
+          "note": "OpenAI 兼容 https://api.tokenfactory.nebius.com/v1/；试用 deepseek-ai/DeepSeek-V4.1-Flash-1017（官方公开目录在列）",
+          "noteEn": "OpenAI-compatible at https://api.tokenfactory.nebius.com/v1/; try deepseek-ai/DeepSeek-V4.1-Flash-1017 (in the public catalogue)",
+          "source": "https://api.tokenfactory.nebius.com/v1/"
+        },
+        {
+          "name": "Lyceum",
+          "quota": "新账号 $20 注册赠金（官方称不过期）",
+          "quotaEn": "$20 signup credit for new accounts (vendor says it does not expire)",
+          "validity": "官方称不过期",
+          "validityEn": "Vendor says it does not expire",
+          "gate": "⚠️ 须绑卡验证（官方称不扣费）；赠金用完按量后付费，建议给 Key 设 spend limit",
+          "gateEn": "⚠️ Card verification required (vendor says it is not charged); metered billing starts after the credit, so set a spend limit on the key",
+          "note": "OpenAI 兼容 https://api.lyceum.technology/openai/v1（另有 Anthropic 兼容端点）；试用 z-ai/glm-5.3-flash；/models 需 Key，模型 ID 以官方文档为准",
+          "noteEn": "OpenAI-compatible at https://api.lyceum.technology/openai/v1 (separate Anthropic-compatible endpoint); try z-ai/glm-5.3-flash; /models needs a key and model IDs follow the official docs",
+          "source": "https://api.lyceum.technology/openai/v1"
+        },
+        {
+          "name": "Neuralwatt",
+          "quota": "添加支付方式得试用额度（官方口径冲突：FAQ 称 $5/30 天、文档称 $1，以控制台到账为准）",
+          "quotaEn": "Trial credit after adding a payment method (vendor claims conflict: FAQ says $5/30 days, docs say $1 — check what lands in the console)",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "需添加支付方式；Trial 并发 2、仅供评估",
+          "gateEn": "Payment method required; trial allows 2 concurrent requests, evaluation only",
+          "note": "OpenAI 兼容 https://api.neuralwatt.com/v1；试用 glm-5.3-flash；实时列表 26 个模型（12-24 实测）",
+          "noteEn": "OpenAI-compatible at https://api.neuralwatt.com/v1; try glm-5.3-flash; 26 models in the live list (checked Dec 24)",
+          "source": "https://api.neuralwatt.com/v1"
+        },
+        {
+          "name": "腾讯云 EdgeOne Makers",
+          "nameEn": "Tencent Cloud EdgeOne Makers",
+          "quota": "免费版内置模型 500,000 tokens/月（商业化后可调整）",
+          "quotaEn": "500,000 built-in model tokens/month on the free plan (may change after general availability)",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "官方称无需信用卡；仅供技术验证、不建议生产；实名要求未核实",
+          "gateEn": "Vendor says no credit card required; technical validation only, not for production; real-name requirement unverified",
+          "note": "OpenAI 兼容 https://ai-gateway.edgeone.link/v1；试用 @makers/deepseek-flash",
+          "noteEn": "OpenAI-compatible at https://ai-gateway.edgeone.link/v1; try @makers/deepseek-flash",
+          "source": "https://ai-gateway.edgeone.link/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "OpenCode Zen 免费池 10 → 9",
+          "itemEn": "OpenCode Zen free pool 10 → 9",
+          "detail": "subq-savant-1.4-free 今日退出实时列表（muse-ember-1.1-free 仍在）；全库 146 → 145",
+          "detailEn": "subq-savant-1.4-free left the live list today (muse-ember-1.1-free remains); catalog 146 → 145",
+          "source": "https://opencode.ai/zen/v1"
+        },
+        {
+          "item": "Openference 免费池 3 → 2",
+          "itemEn": "Openference free pool 3 → 2",
+          "detail": "DeepSeek-V4.1-Flash-1017-Free 提前下线（原定 12-31）；剩 DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）与 Qwen4-35B-A3B-Uncensored-Free（至 12-31）；全库 78 → 76",
+          "detailEn": "DeepSeek-V4.1-Flash-1017-Free was pulled early (was due Dec 31); left: DeepSeek-V4.1-Flash-1214-Free (until Jan 31, 2027) and Qwen4-35B-A3B-Uncensored-Free (until Dec 31); catalog 78 → 76",
+          "source": "https://api.openference.com/v1"
+        },
+        {
+          "item": "BlockRun 可用 $0 模型 2 → 4 个",
+          "itemEn": "BlockRun usable $0 models 2 → 4",
+          "detail": "仍 126 个模型、$0 共 9 个；标 available:true 的回升为 nvidia/nemotron-3-super-120b、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning、nvidia/nemotron-3.5-lightning、poolside/laguna-xs-2.1",
+          "detailEn": "Still 126 models and 9 at $0; available:true rose to nvidia/nemotron-3-super-120b, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, nvidia/nemotron-3.5-lightning, poolside/laguna-xs-2.1",
+          "source": "https://blockrun.ai/api/v1"
+        },
+        {
+          "item": "Vaaya 缩水：免费 ID 9 → 8",
+          "itemEn": "Vaaya shrinks: free IDs 9 → 8",
+          "detail": "全库 350 → 348；openrouter/free 已不在列；LLM7.io 91 → 77（免费档仍 6 个、名单无变化）",
+          "detailEn": "Catalog 350 → 348; openrouter/free is no longer listed; LLM7.io 91 → 77 (still 6 on the free tier, list unchanged)",
+          "source": "https://vaaya.ai/api/llm/v1"
+        },
+        {
+          "item": "其他变动",
+          "itemEn": "Other moves",
+          "detail": "OpenRouter 487 → 489（:free 仍 15）；Kilo 478 → 479（isFree 仍 15）；Vercel 570 → 574（$0 聊天路由仍 6）；Requesty 840 → 841（$0 仍 4）；OrcaRouter 216 → 218（免费 ID 仍 3）；Novita 目录接口连续 20 天 503（v3 端点 43 个模型）",
+          "detailEn": "OpenRouter 487 → 489 (:free still 15); Kilo 478 → 479 (isFree still 15); Vercel 570 → 574 (still 6 $0 chat routes); Requesty 840 → 841 (still 4 $0); OrcaRouter 216 → 218 (still 3 free IDs); Novita’s catalogue endpoint has returned 503 for 20 straight days (v3 endpoint: 43 models)",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "不收录的「伪免费」",
+          "itemEn": "“Fake free” offers not listed",
+          "detail": "Keenable / Gainflow 是搜索抓取 API、不是模型推理；MegaSeek 运营方不明、额度异常大；OakLM 官方无出处；金山云星流免费额度无官方出处——均未核实/不收录",
+          "detailEn": "Keenable / Gainflow are search-scraping APIs, not model inference; MegaSeek has an unknown operator and implausibly large quotas; OakLM has no official source; Kingsoft Cloud Xingliu’s free quota has no official source — all unverified and not listed",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "先领 dl.new：免绑卡、GitHub 登录、每周 1,000 万 DeepSeek V4.1 Flash tokens（周一 UTC 重置），是今天门槛最低的新额度；OpenCode Zen 的 Savant 今日已退出，muse-ember 与 xKiro 的 Savant 趁还在尽快用掉。",
+      "actionEn": "Claim dl.new first: no card, GitHub login, 10M DeepSeek V4.1 Flash tokens per week (resets Monday UTC) — the lowest-friction new quota today. OpenCode Zen dropped Savant today, so use muse-ember and xKiro’s Savant while they last.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://api.dl.new/v1",
+        "https://api.tokenrouter.com/v1",
+        "https://api.axforge.ai/v1",
+        "https://api.tokenfactory.nebius.com/v1/",
+        "https://api.lyceum.technology/openai/v1",
+        "https://api.neuralwatt.com/v1",
+        "https://ai-gateway.edgeone.link/v1"
+      ]
+    },
     {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T10:10:00+08:00",
@@ -540,23 +721,23 @@
     },
     {
       "name": "OpenCode Zen",
-      "quota": "10 个免费模型",
+      "quota": "9 个免费模型",
       "terms": "免注册、免 Key、免绑卡（Key 填任意值）",
-      "note": "含 muse-ember-1.1-free、subq-savant-1.4-free（官方免费窗口已过但仍在 $0 列表）、deepseek-v4.1-flash-free 等；共享池易 429",
+      "note": "含 muse-ember-1.1-free（subq-savant-1.4-free 于 12-24 退出）、deepseek-v4.1-flash-free 等；共享池易 429",
       "source": "https://opencode.ai/zen/v1",
-      "quotaEn": "10 free models",
+      "quotaEn": "9 free models",
       "termsEn": "No signup, no key, no card (any key value works)",
-      "noteEn": "Includes muse-ember-1.1-free and subq-savant-1.4-free (official free window ended, still listed at $0), deepseek-v4.1-flash-free, etc.; the shared pool often returns 429"
+      "noteEn": "Includes muse-ember-1.1-free (subq-savant-1.4-free left on Dec 24), deepseek-v4.1-flash-free, etc.; the shared pool often returns 429"
     },
     {
       "name": "Openference",
-      "quota": "3 个 $0 模型",
+      "quota": "2 个 $0 模型",
       "terms": "无套餐账号需账上至少 $1 余额（免费调用不扣费，不足报 402）",
-      "note": "DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）、DeepSeek-V4.1-Flash-1017-Free 与 Qwen4-35B-A3B-Uncensored-Free（至 2026-12-31）；Inkling-2-Mini 已于 12-21 提前下线",
+      "note": "DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）与 Qwen4-35B-A3B-Uncensored-Free（至 2026-12-31）；DeepSeek-V4.1-Flash-1017-Free 于 12-24 提前下线，Inkling-2-Mini 于 12-21 提前下线",
       "source": "https://api.openference.com/v1",
-      "quotaEn": "3 $0 models",
+      "quotaEn": "2 $0 models",
       "termsEn": "Accounts without a plan need at least $1 balance (free calls are not charged; under $1 returns 402)",
-      "noteEn": "DeepSeek-V4.1-Flash-1214-Free (until Jan 31, 2027), DeepSeek-V4.1-Flash-1017-Free and Qwen4-35B-A3B-Uncensored-Free (until Dec 31, 2026); Inkling-2-Mini was pulled early on Dec 21"
+      "noteEn": "DeepSeek-V4.1-Flash-1214-Free (until Jan 31, 2027) and Qwen4-35B-A3B-Uncensored-Free (until Dec 31, 2026); DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24, Inkling-2-Mini on Dec 21"
     },
     {
       "name": "xKiro AI",
@@ -582,11 +763,11 @@
       "name": "Vaaya",
       "quota": "每日 200,000 Tokens",
       "terms": "30 RPM；免绑卡",
-      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 9 个（含音频/嵌入）",
+      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 8 个（openrouter/free 已不在列，含音频/嵌入）",
       "source": "https://vaaya.ai/api/llm/v1",
       "quotaEn": "200,000 tokens/day",
       "termsEn": "30 RPM; no card required",
-      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 9 free IDs (including audio and embedding models)"
+      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 8 free IDs (openrouter/free dropped; includes audio and embedding models)"
     },
     {
       "name": "Malibu",
@@ -611,13 +792,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，2 个标 available:true",
+      "quota": "9 个 $0 模型，4 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "可用：nemotron-3-ultra-550b、poolside/laguna-xs-2.1；可用性每日波动",
+      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b、nemotron-3.5-lightning、poolside/laguna-xs-2.1；可用性每日波动",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models, 2 marked available:true",
+      "quotaEn": "9 $0 models, 4 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "Available: nemotron-3-ultra-550b, poolside/laguna-xs-2.1; availability fluctuates daily"
+      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b, nemotron-3.5-lightning, poolside/laguna-xs-2.1; availability fluctuates daily"
     },
     {
       "name": "GrexLabs",
@@ -688,6 +869,77 @@
       "note": "OpenAI 兼容 api.hanzo.ai/v1；第三方称免费 API 已取消、转按量，与实时列表冲突，以控制台到账为准、未核实前勿充值；统一 API 中转，禁发敏感内容",
       "noteEn": "OpenAI-compatible at api.hanzo.ai/v1; a third party says the free API was cancelled and moved to metered billing, conflicting with the live list — check the console and do not top up before verifying; shared API proxy, do not send sensitive content",
       "source": "https://api.hanzo.ai/v1"
+    },
+    {
+      "name": "dl.new",
+      "quota": "每周 1,000 万 DeepSeek V4.1 Flash tokens（Free 档）",
+      "quotaEn": "10M DeepSeek V4.1 Flash tokens per week (Free tier)",
+      "terms": "免绑卡、GitHub 登录；周一 00:00 UTC 重置；用完暂停、无超额收费；一人一免费账号；速度下限 60 tok/s",
+      "termsEn": "No card; GitHub login; resets Monday 00:00 UTC; pauses when used up with no overage; one free account per person; 60 tok/s speed floor",
+      "note": "OpenAI 兼容 api.dl.new/v1（另支持 Anthropic /anthropic）；试用 deepseek/deepseek-v4.1-flash-1214",
+      "noteEn": "OpenAI-compatible at api.dl.new/v1 (also Anthropic /anthropic); try deepseek/deepseek-v4.1-flash-1214",
+      "source": "https://api.dl.new/v1"
+    },
+    {
+      "name": "TokenRouter",
+      "quota": "2 个模型标价 $0：deepseek-v4.1-flash-1214-free、nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "quotaEn": "2 models priced $0: deepseek-v4.1-flash-1214-free, nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "terms": "免费限额 / 截止 / 是否免绑卡均未公布（未核实）",
+      "termsEn": "Free limits, deadline and card requirement are not published (unverified)",
+      "note": "OpenAI 兼容 api.tokenrouter.com/v1；统一 API 中转，禁发敏感内容；勿与 BYOK 网关 tokenrouter.io 混淆",
+      "noteEn": "OpenAI-compatible at api.tokenrouter.com/v1; shared API proxy, do not send sensitive content; not the same as the BYOK gateway tokenrouter.io",
+      "source": "https://api.tokenrouter.com/v1"
+    },
+    {
+      "name": "AxForge",
+      "quota": "每 30 天 300 万免费 serverless tokens（launch offer）",
+      "quotaEn": "3M free serverless tokens every 30 days (launch offer)",
+      "terms": "⚠️ 须绑卡验证（Stripe card check，不扣款；每卡 12 个月限解锁一次）",
+      "termsEn": "⚠️ Card verification required (Stripe card check, not charged; one unlock per card per 12 months)",
+      "note": "OpenAI 兼容 api.axforge.ai/v1（另支持 Anthropic /v1/messages）；试用 qwen3.8-27b；/v1/models 需 Key，模型 ID 以官方文档为准",
+      "noteEn": "OpenAI-compatible at api.axforge.ai/v1 (also Anthropic /v1/messages); try qwen3.8-27b; /v1/models needs a key; model IDs follow the official docs",
+      "source": "https://api.axforge.ai/v1"
+    },
+    {
+      "name": "Nebius Token Factory",
+      "quota": "Builder Program 免费加入送 $25 credit（90 天过期）",
+      "quotaEn": "Free Builder Program membership includes a $25 credit (expires after 90 days)",
+      "terms": "⚠️ 须建 billing account 且需银行卡、有自动扣款机制；$25 能否免绑卡用掉未核实",
+      "termsEn": "⚠️ Billing account with a card and auto-charge is required per billing docs; whether the $25 works without a card is unverified",
+      "note": "OpenAI 兼容 api.tokenfactory.nebius.com/v1/；试用 deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "noteEn": "OpenAI-compatible at api.tokenfactory.nebius.com/v1/; try deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "source": "https://api.tokenfactory.nebius.com/v1/"
+    },
+    {
+      "name": "Lyceum",
+      "quota": "新账号 $20 注册赠金（官方称不过期）",
+      "quotaEn": "$20 signup credit for new accounts (vendor says it does not expire)",
+      "terms": "⚠️ 须绑卡验证（官方称不扣费）；赠金用完按量后付费，建议给 Key 设 spend limit",
+      "termsEn": "⚠️ Card verification required (vendor says not charged); metered billing after the credit, so set a key spend limit",
+      "note": "OpenAI 兼容 api.lyceum.technology/openai/v1（另有 Anthropic 兼容端点）；试用 z-ai/glm-5.3-flash",
+      "noteEn": "OpenAI-compatible at api.lyceum.technology/openai/v1 (separate Anthropic-compatible endpoint); try z-ai/glm-5.3-flash",
+      "source": "https://api.lyceum.technology/openai/v1"
+    },
+    {
+      "name": "Neuralwatt",
+      "quota": "添加支付方式得试用额度（FAQ $5/30 天 vs 文档 $1，以控制台到账为准）",
+      "quotaEn": "Trial credit after adding a payment method (FAQ says $5/30 days vs docs $1 — check the console)",
+      "terms": "需添加支付方式；Trial 并发 2、仅供评估",
+      "termsEn": "Payment method required; trial allows 2 concurrent requests, evaluation only",
+      "note": "OpenAI 兼容 api.neuralwatt.com/v1；试用 glm-5.3-flash；实时列表 26 个模型（12-24 实测）",
+      "noteEn": "OpenAI-compatible at api.neuralwatt.com/v1; try glm-5.3-flash; 26 models in the live list (checked Dec 24)",
+      "source": "https://api.neuralwatt.com/v1"
+    },
+    {
+      "name": "腾讯云 EdgeOne Makers",
+      "nameEn": "Tencent Cloud EdgeOne Makers",
+      "quota": "免费版内置模型 500,000 tokens/月",
+      "quotaEn": "500,000 built-in model tokens/month on the free plan",
+      "terms": "官方称无需信用卡；仅供技术验证、不建议生产；实名要求未核实",
+      "termsEn": "Vendor says no credit card; technical validation only, not for production; real-name requirement unverified",
+      "note": "OpenAI 兼容 ai-gateway.edgeone.link/v1；试用 @makers/deepseek-flash",
+      "noteEn": "OpenAI-compatible at ai-gateway.edgeone.link/v1; try @makers/deepseek-flash",
+      "source": "https://ai-gateway.edgeone.link/v1"
     }
   ],
   "deadlines": [
@@ -741,11 +993,11 @@
     },
     {
       "date": "2026-12-31",
-      "item": "Openference 两个免费模型到期",
-      "note": "DeepSeek-V4.1-Flash-1017-Free 与 Qwen4-35B-A3B-Uncensored-Free 至 12-31",
+      "item": "Openference Qwen4-35B-A3B 免费模型到期",
+      "note": "DeepSeek-V4.1-Flash-1017-Free 已于 12-24 提前下线；Qwen4-35B-A3B-Uncensored-Free 至 12-31（1214-Free 至 2027-01-31）",
       "source": "https://api.openference.com/v1",
-      "itemEn": "Two Openference free models expire",
-      "noteEn": "DeepSeek-V4.1-Flash-1017-Free and Qwen4-35B-A3B-Uncensored-Free until Dec 31"
+      "itemEn": "Openference Qwen4-35B-A3B free model expires",
+      "noteEn": "DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24; Qwen4-35B-A3B-Uncensored-Free runs through Dec 31 (1214-Free through Jan 31, 2027)"
     }
   ]
 }
