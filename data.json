@@ -1,7 +1,109 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:50:00+08:00",
+  "updatedAt": "2026-12-25T10:25:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T10:25:00+08:00",
+      "expiring": [
+        {
+          "item": "Inception Mercury API 关停",
+          "itemEn": "Inception Mercury API shuts down",
+          "deadline": "2026-12-28",
+          "note": "1 亿免费额度须在关停前用完",
+          "noteEn": "Use up the 100M free tokens before the shutdown",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "七牛云 Conatus / 微信 AI 小程序 / 腾讯云 TokenHub / SCNet MaaS / Openference Qwen4",
+          "itemEn": "Qiniu Conatus / WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / Openference Qwen4",
+          "deadline": "2026-12-31",
+          "note": "领取或免费窗口均到 12-31",
+          "noteEn": "Claim or free windows all end Dec 31",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Ember 1.1 / SubQ Savant 1.4（免费窗口已过）",
+          "itemEn": "Ember 1.1 / SubQ Savant 1.4 (free window over)",
+          "deadline": "随时可能下线",
+          "note": "xKiro 的 Savant 今日退出（Ember 12-23 已退）；OpenCode Zen 的 muse-ember-1.1-free 仍在（免费池 9 个）；OpenRouter / Kilo 无 Ember",
+          "noteEn": "xKiro dropped Savant today (Ember left Dec 23); OpenCode Zen still lists muse-ember-1.1-free (9 free models); OpenRouter and Kilo have no Ember",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "Experiential Labs",
+          "quota": "Free 档 $0/月；核心模型（GPT-6 Luna、DeepSeek Flash Latest 1214、Clef 决策端点）共享每日 100 万 Tokens（输入+输出，00:00 UTC 重置）",
+          "quotaEn": "Free tier $0/month; core models (GPT-6 Luna, DeepSeek Flash Latest 1214, Clef decision endpoint) share 1M tokens/day (input + output, resets 00:00 UTC)",
+          "validity": "未公布",
+          "validityEn": "Not published",
+          "gate": "⚠️ 须 $1 绑卡验证（官方称临时冻结、自动释放，不充入余额）",
+          "gateEn": "⚠️ $1 card verification required (vendor says it is temporarily held and auto-released, not credited)",
+          "note": "OpenAI 兼容 https://api.experientiallabs.ai/v1；试用 gpt-6-luna:free（<slug>:free 为仅免费、超额停用不扣费）；每模型 10 RPM / 250K 输入 TPM；/v1/models 需 Key、实时列表未核实；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.experientiallabs.ai/v1; try gpt-6-luna:free (<slug>:free is free-only and pauses instead of charging overage); 10 RPM / 250K input TPM per model; /v1/models needs a key and the live list is unverified; shared API proxy, do not send sensitive content",
+          "source": "https://api.experientiallabs.ai/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "xKiro 缩水：$0 模型 42 → 41",
+          "itemEn": "xKiro shrinks: $0 models 42 → 41",
+          "detail": "全库 144 → 143；subquadratic/subq-savant-1.4:free 今日退出实时列表（Ember 12-23 已退）；OpenCode Zen 的 muse-ember-1.1-free 仍在（全库 145、免费池 9 个）",
+          "detailEn": "Catalog 144 → 143; subquadratic/subq-savant-1.4:free left the live list today (Ember left Dec 23); OpenCode Zen still lists muse-ember-1.1-free (catalog 145, 9 free models)",
+          "source": "https://api.xkiro.com/v1"
+        },
+        {
+          "item": "已过期：智谱 GLM-5.3-Flash 五折已结束",
+          "itemEn": "Expired: Zhipu GLM-5.3-Flash 50% off has ended",
+          "detail": "活动于 12-24 结束，按量 API 恢复原价；Inception Mercury API 仍将于 12-28 关停（12-31 前还有七牛 / 微信 / TokenHub / SCNet 领取窗口）",
+          "detailEn": "The promotion ended Dec 24 and metered API pricing is back to list; Inception Mercury API still shuts down Dec 28 (Qiniu / WeChat / TokenHub / SCNet claim windows run through Dec 31)",
+          "source": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision"
+        },
+        {
+          "item": "纠正：Mistral 无免费 API 额度",
+          "itemEn": "Correction: Mistral has no free API quota",
+          "detail": "官方文档 12-25 直读确认：Free mode 只含 Vibe / Studio 试用额度，不含 API 用量；Free 账号 Key 调用聊天接口报 HTTP 402（code 2314），须开预付按量付费或升 Pro / Max / Team——旧「每月含免费额度」口径作废，勿为免费 API 注册",
+          "detailEn": "Official docs (read Dec 25) confirm Free mode only covers Vibe / Studio trial usage, not API usage; a Free-account key calling chat returns HTTP 402 (code 2314) and needs prepaid metered billing or Pro / Max / Team — the old “monthly free API quota” claim is dead; don’t sign up for free API",
+          "source": "https://docs.mistral.ai/deployment/laplateforme/tier/"
+        },
+        {
+          "item": "Hanzo AI 554 → 517 个模型，实时列表无免费模型",
+          "itemEn": "Hanzo AI 554 → 517 models, no free-labelled models in the live list",
+          "detail": "今日实时列表无模型标 free:true（复测时端点一度 502）；免费额度本就未公布数字，第三方称免费 API 已取消；以控制台到账为准、勿充值",
+          "detailEn": "No model in today’s live list is marked free:true (the endpoint briefly returned 502 during the check); the free amount was never published and a third party says the free API is gone — check the console and don’t top up",
+          "source": "https://api.hanzo.ai/v1"
+        },
+        {
+          "item": "BlockRun 可用 $0 模型 4 → 3 个",
+          "itemEn": "BlockRun usable $0 models 4 → 3",
+          "detail": "仍 126 个模型、$0 共 9 个；标 available:true 的降至 nvidia/nemotron-3-super-120b、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning、poolside/laguna-xs-2.1（nemotron-3.5-lightning 退出可用）",
+          "detailEn": "Still 126 models and 9 at $0; available:true fell to nvidia/nemotron-3-super-120b, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, poolside/laguna-xs-2.1 (nemotron-3.5-lightning is no longer available)",
+          "source": "https://blockrun.ai/api/v1"
+        },
+        {
+          "item": "其他变动",
+          "itemEn": "Other moves",
+          "detail": "Vaaya 免费 ID 8 → 9（openrouter/free 回归，全库仍 348）；cheapllm.shop 3 → 4 个模型（新增付费 deepseek-v4.1-flash-1214-tee，qwen4-35b-a3b 仍免费）；Kilo 479 → 480（isFree 仍 15）；OpenRouter 仍 489（:free 15）；Vercel 574 → 575（$0 仍 6）；Requesty 841 → 838（$0 仍 4）；LLM7.io 77 → 80（免费档仍 6）；Novita 连续 21 天 503",
+          "detailEn": "Vaaya free IDs 8 → 9 (openrouter/free is back; catalog still 348); cheapllm.shop 3 → 4 models (added paid deepseek-v4.1-flash-1214-tee; qwen4-35b-a3b still free); Kilo 479 → 480 (isFree still 15); OpenRouter still 489 (:free 15); Vercel 574 → 575 (still 6 $0); Requesty 841 → 838 (still 4 $0); LLM7.io 77 → 80 (still 6 on the free tier); Novita has returned 503 for 21 straight days",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "未收录 / 待核实",
+          "itemEn": "Not listed / unverified",
+          "detail": "移动云 MoMA「2500 万 Tokens 免费试用（至 2026-12-31）」多源引述官方帮助页，但今日官方页直连失败、Base URL 与可用模型 ID 未核实，暂不收录；CCode Free 是终端编程智能体内的额度、其他工具须付费档，进不了网关",
+          "detailEn": "China Mobile Cloud MoMA’s “25M free tokens (through Dec 31, 2026)” is cited by several sources from official help pages, but the official page failed to load today and its base URL / usable model IDs are unverified — not listed yet; CCode Free is an allowance inside a terminal coding agent, other tools need a paid tier, so it cannot plug into a gateway",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "今天优先消耗余下的免费入口：OpenCode Zen 的 muse-ember-1.1-free 仍在，xKiro 的 Savant 也已退出——这类「免费窗口已过但入口还在」的模型随时会没；新渠道 Experiential Labs 每日 100 万 Tokens 但须 $1 绑卡验证，按需再上；12-31 前把七牛 / TokenHub / SCNet 等领取窗口用掉。",
+      "actionEn": "Use up the remaining free entries today: OpenCode Zen still lists muse-ember-1.1-free and xKiro just dropped Savant — these post-window free models can vanish any day. Experiential Labs offers 1M tokens/day but needs a $1 card check, so only take it if you need it; and claim the Qiniu / TokenHub / SCNet windows before Dec 31.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://api.experientiallabs.ai/v1",
+        "https://docs.mistral.ai/deployment/laplateforme/tier/"
+      ]
+    },
     {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T10:50:00+08:00",
@@ -741,13 +843,13 @@
     },
     {
       "name": "xKiro AI",
-      "quota": "42 个 $0 模型",
+      "quota": "41 个 $0 模型",
       "terms": "免费模型每日 500K tokens（Telegram 验证后 1M/天），30 RPM 量级（以控制台为准）",
-      "note": "含 qwen/qwen3.8-max:free、subquadratic/subq-savant-1.4:free；meta/muse-ember-1.1:free 于 12-23 退出",
+      "note": "含 qwen/qwen3.8-max:free；meta/muse-ember-1.1:free 于 12-23、subquadratic/subq-savant-1.4:free 于 12-25 退出",
       "source": "https://api.xkiro.com/v1",
-      "quotaEn": "42 $0 models",
+      "quotaEn": "41 $0 models",
       "termsEn": "Free models: 500K tokens/day (1M/day after Telegram verification), around 30 RPM (check the console)",
-      "noteEn": "Includes qwen/qwen3.8-max:free, subquadratic/subq-savant-1.4:free; meta/muse-ember-1.1:free left the live list on Dec 23"
+      "noteEn": "Includes qwen/qwen3.8-max:free; meta/muse-ember-1.1:free left on Dec 23 and subquadratic/subq-savant-1.4:free on Dec 25"
     },
     {
       "name": "Requesty",
@@ -763,11 +865,11 @@
       "name": "Vaaya",
       "quota": "每日 200,000 Tokens",
       "terms": "30 RPM；免绑卡",
-      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 8 个（openrouter/free 已不在列，含音频/嵌入）",
+      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 9 个（openrouter/free 今日回归，含音频/嵌入）",
       "source": "https://vaaya.ai/api/llm/v1",
       "quotaEn": "200,000 tokens/day",
       "termsEn": "30 RPM; no card required",
-      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 8 free IDs (openrouter/free dropped; includes audio and embedding models)"
+      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 9 free IDs (openrouter/free returned today; includes audio and embedding models)"
     },
     {
       "name": "Malibu",
@@ -792,13 +894,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，4 个标 available:true",
+      "quota": "9 个 $0 模型，3 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b、nemotron-3.5-lightning、poolside/laguna-xs-2.1；可用性每日波动",
+      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b-a3b-reasoning、poolside/laguna-xs-2.1；可用性每日波动",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models, 4 marked available:true",
+      "quotaEn": "9 $0 models, 3 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b, nemotron-3.5-lightning, poolside/laguna-xs-2.1; availability fluctuates daily"
+      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b-a3b-reasoning, poolside/laguna-xs-2.1; availability fluctuates daily"
     },
     {
       "name": "GrexLabs",
@@ -862,12 +964,12 @@
     },
     {
       "name": "Hanzo AI",
-      "quota": "注册送少量免费额度（数字未公布）；554 个模型中含 free 聊天模型",
-      "quotaEn": "Small free credit on signup (amount not published); 554 models with free-labelled chat models",
+      "quota": "注册送少量免费额度（数字未公布）；517 个模型中实时列表无标 free 的聊天模型",
+      "quotaEn": "Small free credit on signup (amount not published); 517 models, but no free-labelled chat model in the live list",
       "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl、nvidia/nemotron-3-ultra-550b-a55b",
       "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl, nvidia/nemotron-3-ultra-550b-a55b",
-      "note": "OpenAI 兼容 api.hanzo.ai/v1；第三方称免费 API 已取消、转按量，与实时列表冲突，以控制台到账为准、未核实前勿充值；统一 API 中转，禁发敏感内容",
-      "noteEn": "OpenAI-compatible at api.hanzo.ai/v1; a third party says the free API was cancelled and moved to metered billing, conflicting with the live list — check the console and do not top up before verifying; shared API proxy, do not send sensitive content",
+      "note": "12-25 实时列表无 free:true 模型（复测端点一度 502）；第三方称免费 API 已取消、转按量；未核实前勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
+      "noteEn": "Dec 25 live list has no free:true model (the endpoint briefly returned 502 during the check); a third party says the free API was cancelled and moved to metered billing; do not top up before verifying; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
       "source": "https://api.hanzo.ai/v1"
     },
     {
@@ -940,17 +1042,19 @@
       "note": "OpenAI 兼容 ai-gateway.edgeone.link/v1；试用 @makers/deepseek-flash",
       "noteEn": "OpenAI-compatible at ai-gateway.edgeone.link/v1; try @makers/deepseek-flash",
       "source": "https://ai-gateway.edgeone.link/v1"
+    },
+    {
+      "name": "Experiential Labs",
+      "quota": "Free 档 $0/月；核心模型共享每日 100 万 Tokens（输入+输出）",
+      "quotaEn": "Free tier $0/month; core models share 1M tokens/day (input + output)",
+      "terms": "00:00 UTC 重置；每模型 10 RPM / 250K 输入 TPM；⚠️ 须 $1 绑卡验证（称临时冻结、自动释放，不充入余额）",
+      "termsEn": "Resets 00:00 UTC; 10 RPM / 250K input TPM per model; ⚠️ $1 card verification required (said to be temporarily held and auto-released, not credited)",
+      "note": "OpenAI 兼容 api.experientiallabs.ai/v1；试用 gpt-6-luna:free（<slug>:free 超额停用不扣费）；/v1/models 需 Key、实时列表未核实；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.experientiallabs.ai/v1; try gpt-6-luna:free (<slug>:free pauses instead of charging overage); /v1/models needs a key and the live list is unverified; shared API proxy, do not send sensitive content",
+      "source": "https://api.experientiallabs.ai/v1"
     }
   ],
   "deadlines": [
-    {
-      "date": "2026-12-24",
-      "item": "智谱 GLM-5.3-Flash 五折结束",
-      "note": "11-24 至 12-24 套餐内 GLM-5.3-Flash 抵扣五折（额度翻倍）",
-      "source": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision",
-      "itemEn": "Zhipu GLM-5.3-Flash 50% off ends",
-      "noteEn": "Nov 24 – Dec 24: GLM-5.3-Flash plan usage is discounted 50% (2× effective quota)"
-    },
     {
       "date": "2026-12-28",
       "item": "Inception Mercury API 彻底关停",
