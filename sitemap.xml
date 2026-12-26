@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23,7 +23,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/reports/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/reports/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/reports/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,9 +32,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/reports/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/reports/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/reports/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dailytokenshow.com/reports/2026-12-26/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/reports/2026-12-26/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/reports/2026-12-26/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/reports/2026-12-26/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dailytokenshow.com/zh/reports/2026-12-26/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dailytokenshow.com/reports/2026-12-26/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dailytokenshow.com/zh/reports/2026-12-26/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dailytokenshow.com/reports/2026-12-26/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailytokenshow.com/reports/2026-12-25/</loc>
