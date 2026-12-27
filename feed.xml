@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Free AI token offers, limited-time deals, price cuts and shutdowns — tracked daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:10:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token Deals Daily — Dec 27, 2026</title>
+      <link>https://dailytokenshow.com/reports/2026-12-27/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/reports/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:10:00 GMT</pubDate>
+      <description>Use Sybil first (all models free through Jan 1, 2027, 09:00 PT, then no free tier) and OpenCode Zen’s muse-ember; Inception shuts down tomorrow; if you still call kimi-k2.6 / kimi-k2.7-code, migrate to kimi-k3.1-pro (K2 retires at month-end); Dots is free now but uses an api-key header, and Entrim gives $10 but needs a card — take them only if you need them. (5 expiring · 2 new · 7 shrunk)</description>
+    </item>
     <item>
       <title>AI Token Deals Daily — Dec 26, 2026</title>
       <link>https://dailytokenshow.com/reports/2026-12-26/</link>
