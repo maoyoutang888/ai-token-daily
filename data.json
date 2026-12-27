@@ -1,7 +1,138 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T10:50:00+08:00",
+  "updatedAt": "2026-12-27T09:10:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T09:10:00+08:00",
+      "expiring": [
+        {
+          "item": "Inception Mercury API 关停",
+          "itemEn": "Inception Mercury API shuts down",
+          "deadline": "2026-12-28",
+          "note": "明天（12-28）关停，1 亿免费额度须用完；关停后 API 与平台数据均不可访问",
+          "noteEn": "Shuts down tomorrow, Dec 28 — use up the 100M free tokens; after shutdown the API and platform data are inaccessible",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Sybil 全模型免费结束",
+          "itemEn": "Sybil: all-model free period ends",
+          "deadline": "2027-01-01",
+          "note": "免费至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；今日 110 个模型中 107 个标 unbilled，之后须套餐或 credits、无免费档",
+          "noteEn": "Free through Jan 1, 2027, 09:00 PT; 107 of 110 models are marked unbilled today, and afterwards a plan or credits are required with no free tier",
+          "source": "https://api.hub.sybil.com/v1"
+        },
+        {
+          "item": "12-31 截止：七牛云 Conatus / 微信 AI 小程序 / 腾讯云 TokenHub / SCNet MaaS / Openference Qwen4 / WorkBuddy 国际版 DeepSeek V4.1 Flash 零积分",
+          "itemEn": "Dec 31 deadlines: Qiniu Conatus / WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / Openference Qwen4 / WorkBuddy international DeepSeek V4.1 Flash free credits",
+          "deadline": "2026-12-31",
+          "note": "领取或免费窗口均到 12-31；WorkBuddy 国际版 Hy4.1 Flash 另至 2027-01-31；均以客户端/控制台扣费显示为准",
+          "noteEn": "Claim or free windows all end Dec 31; WorkBuddy international Hy4.1 Flash runs through Jan 31, 2027; check the client/console billing display",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Kimi K2 系列计划 2026 年 12 月底退役",
+          "itemEn": "Kimi K2 series scheduled to retire at the end of December 2026",
+          "deadline": "2026-12-31",
+          "note": "官方未公布具体日期；新注册用户 10-31 起已不可用，存量用户用到退役；仍调 kimi-k2.6 / kimi-k2.7-code 的尽快迁 kimi-k3.1-pro；kimi-k3.2-flash API 暂未上线、须联系销售",
+          "noteEn": "Exact date not published; unavailable to new users since Oct 31, existing users keep access until retirement; migrate kimi-k2.6 / kimi-k2.7-code to kimi-k3.1-pro; kimi-k3.2-flash is not on the API yet — contact sales",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Ember 1.1 / SubQ Savant 1.4（免费窗口已过）",
+          "itemEn": "Ember 1.1 / SubQ Savant 1.4 (free window over)",
+          "deadline": "随时可能下线",
+          "note": "OpenCode Zen 的 muse-ember-1.1-free 仍在（免费池 9 个）；xKiro 的 Ember 12-23、Savant 12-25 均已退出；OpenRouter / Kilo 无 Ember",
+          "noteEn": "OpenCode Zen still lists muse-ember-1.1-free (9 free models); xKiro has dropped both Ember (Dec 23) and Savant (Dec 25); OpenRouter and Kilo have no Ember",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "小红书 Dots",
+          "nameEn": "Xiaohongshu Dots",
+          "quota": "dots3-note-prev 当前免费体验、暂不收费（标价 $0.14/$0.28 每百万 Tokens，恢复收费前提前告知，无公布截止日）；512K 上下文，支持文本/图片/视频/音频输入",
+          "quotaEn": "dots3-note-prev is free for now (list price $0.14/$0.28 per million tokens; advance notice promised before billing starts; no end date published); 512K context; text/image/video/audio input",
+          "validity": "未公布（恢复收费前官网与 API 页提前告知）",
+          "validityEn": "Not published (advance notice promised on the site and API page before billing starts)",
+          "gate": "手机号或小红书账号扫码登录建 Key；单 Key 默认 60 RPM / 1.5M TPM；⚠️ 认证走 api-key 请求头、非 Bearer，接网关须确认支持自定义请求头",
+          "gateEn": "Create a key via phone number or Xiaohongshu QR login; 60 RPM / 1.5M TPM per key by default; ⚠️ auth uses an api-key header, not Bearer — confirm your gateway supports custom headers",
+          "note": "OpenAI / Anthropic 双兼容，Base URL https://note3-prev-api.askdiandian.com（OpenAI 路径 /v1/chat/completions）；/v1/models 404，试用模型 ID dots3-note-prev（以官方文档为准）；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI- and Anthropic-compatible, base URL https://note3-prev-api.askdiandian.com (OpenAI path /v1/chat/completions); /v1/models returns 404 — use model ID dots3-note-prev per the official docs; shared API proxy, do not send sensitive content",
+          "source": "https://note3-prev-api.askdiandian.com"
+        },
+        {
+          "name": "Entrim",
+          "quota": "新用户 $10 免费 credits（发放后 14 天过期）",
+          "quotaEn": "$10 free credits for new users (expires 14 days after issue)",
+          "validity": "发放后 14 天；邮箱验证后 7 天内领取",
+          "validityEn": "14 days after issue; claim within 7 days of email verification",
+          "gate": "⚠️ 须绑卡做 $1 临时授权冻结验证；并非所有国家/账号可用；未付费充值不延长",
+          "gateEn": "⚠️ Card required for a $1 temporary authorization hold; not available in every country/account; a paid top-up is needed to extend",
+          "note": "OpenAI 兼容 https://api.entrim.ai/v1；实时 10 个模型，试用 zai-org/GLM-5.3-Flash、deepseek-ai/DeepSeek-V4.1-Flash-1214（beta）；⚠️ DeepSeek V4.1 Flash 1017 两款标 deprecated、12-28 退役，勿用旧 ID；欧盟自有数据中心、官方称不训练提示词；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.entrim.ai/v1; 10 models in the live list; try zai-org/GLM-5.3-Flash and deepseek-ai/DeepSeek-V4.1-Flash-1214 (beta); ⚠️ the two DeepSeek V4.1 Flash 1017 models are marked deprecated and retire Dec 28 — do not use the old IDs; EU-owned data center, vendor says prompts are not used for training; shared API proxy, do not send sensitive content",
+          "source": "https://api.entrim.ai/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "已过期：WorkBuddy 国际版 Kimi K3.2 Flash 零积分",
+          "itemEn": "Expired: WorkBuddy international Kimi K3.2 Flash free credits",
+          "detail": "零积分已于 12-26 结束；DeepSeek V4.1 Flash 零积分至 12-31，Hy4.1 Flash 限免至 2027-01-31，均以客户端模型旁扣费显示为准",
+          "detailEn": "The free-credits offer ended Dec 26; DeepSeek V4.1 Flash runs through Dec 31 and Hy4.1 Flash through Jan 31, 2027 — check the billing display next to the model in the client",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Hanzo AI 恢复访问：615 个模型、32 个标 free",
+          "itemEn": "Hanzo AI is back: 615 models, 32 marked free",
+          "detail": "12-25 一度 502 且无 free 模型，今日实时列表恢复至 615 个模型、32 个标 free:true（含 hanzo/zen、zen-coder、zen-vl 及图像/语音模型）；免费额度数字官方仍未公布，第三方称免费 API 已取消，以控制台到账为准、勿充值；已重新放回「当前有效」",
+          "detailEn": "After a 502 outage with no free models on Dec 25, the live list is back to 615 models with 32 marked free:true (including hanzo/zen, zen-coder, zen-vl plus image/audio models); the free amount is still unpublished and a third party says the free API was cancelled — check the console and do not top up; restored to Current Offers",
+          "source": "https://api.hanzo.ai/v1"
+        },
+        {
+          "item": "xKiro 回升：143 → 144 个模型，$0 41 → 42 个",
+          "itemEn": "xKiro rebounds: 143 → 144 models, $0 models 41 → 42",
+          "detail": "输入输出均 $0 的免费模型回升 1 个；Ember / Savant 仍未回归；全库 144",
+          "detailEn": "One more model is $0 for both input and output; Ember and Savant are still absent; catalog 144",
+          "source": "https://api.xkiro.com/v1"
+        },
+        {
+          "item": "BlockRun 可用 $0 模型回升至 5 个",
+          "itemEn": "BlockRun usable $0 models rebound to 5",
+          "detail": "仍 126 个模型、$0 共 9 个；标 available:true 的为 nvidia/nemotron-3-super-120b、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning、nvidia/nemotron-3.5-lightning、poolside/laguna-xs-2.1、nvidia/nemotron-3.5-bolt；仍以调用时实测为准",
+          "detailEn": "Still 126 models and 9 at $0; available:true are nvidia/nemotron-3-super-120b, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, nvidia/nemotron-3.5-lightning, poolside/laguna-xs-2.1, nvidia/nemotron-3.5-bolt; verify at call time",
+          "source": "https://blockrun.ai/api/v1"
+        },
+        {
+          "item": "其他变动",
+          "itemEn": "Other moves",
+          "detail": "OpenRouter 490 → 495（:free 仍 15）；Kilo 480 → 485（isFree 仍 15）；Vaaya 348 → 349（免费 ID 仍 9）；OrcaRouter 219 → 220（免费 ID 仍 3）；Neuralwatt 26 → 27（glm-5.3-flash 仍在列）；Coarena 目录仍为空（0 模型）；Malibu 公开目录今日不可达（昨日 88 条）；Novita 连续 23 天 503",
+          "detailEn": "OpenRouter 490 → 495 (:free still 15); Kilo 480 → 485 (isFree still 15); Vaaya 348 → 349 (still 9 free IDs); OrcaRouter 219 → 220 (still 3 free IDs); Neuralwatt 26 → 27 (glm-5.3-flash still listed); Coarena catalogue still empty (0 models); Malibu catalogue unreachable today (88 entries yesterday); Novita has returned 503 for 23 straight days",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "其余无变化",
+          "itemEn": "Everything else unchanged",
+          "detail": "OpenCode Zen 145（免费 9 个，muse-ember-1.1-free 仍在）；Openference 76（免费 2 个）；GrexLabs 304（:free 21）；Void 99（53 个 free 档）；OVHcloud 33；Kado 1；Dahl 3；LLM7.io 80（免费档 6）；Berget 15；Plugsky 47（free 2）；cheapllm.shop 4；Synap 19（qwen3-coder-30b 仍在）；Requesty 839（$0 4）；Vercel 574（$0 6）；Gonka Broker 4",
+          "detailEn": "OpenCode Zen 145 (9 free, muse-ember-1.1-free remains); Openference 76 (2 free); GrexLabs 304 (:free 21); Void 99 (53 on free tiers); OVHcloud 33; Kado 1; Dahl 3; LLM7.io 80 (6 on free tier); Berget 15; Plugsky 47 (2 free); cheapllm.shop 4; Synap 19 (qwen3-coder-30b still listed); Requesty 839 (4 $0); Vercel 574 (6 $0); Gonka Broker 4",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "未收录 / 待核实",
+          "itemEn": "Not listed / unverified",
+          "detail": "AI21 Labs 官方定价页称 $10 试用 credits 免绑卡，但有效期口径冲突（定价页 7 天 vs 文档 3 个月），且第三方 12-18 称注册入口跳回官网首页、新号能否领到未核实；Jina / Voyage AI 的免费额度是向量/重排类、非聊天模型，进不了聊天网关",
+          "detailEn": "AI21 Labs advertises $10 trial credits with no card on its pricing page, but the validity conflicts (7 days on the pricing page vs 3 months in the docs) and a third party reported on Dec 18 that signup redirects to the homepage, so whether new accounts can claim is unverified; Jina / Voyage AI free allowances are embeddings/rerankers, not chat models, so they cannot plug into a chat gateway",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "先消耗 Sybil（全模型免费到 2027-01-01 09:00 PT，之后没有免费档）和 OpenCode Zen 的 muse-ember；Inception 明天关停；仍用 kimi-k2.6 / kimi-k2.7-code 的尽快迁到 kimi-k3.1-pro（K2 系列月底退役）；新渠道 Dots 当前免费但认证走 api-key 头、Entrim 送 $10 但须绑卡，按需再上。",
+      "actionEn": "Use Sybil first (all models free through Jan 1, 2027, 09:00 PT, then no free tier) and OpenCode Zen’s muse-ember; Inception shuts down tomorrow; if you still call kimi-k2.6 / kimi-k2.7-code, migrate to kimi-k3.1-pro (K2 retires at month-end); Dots is free now but uses an api-key header, and Entrim gives $10 but needs a card — take them only if you need them.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://note3-prev-api.askdiandian.com",
+        "https://api.entrim.ai/v1"
+      ]
+    },
     {
       "date": "2026-12-26",
       "generatedAt": "2026-12-26T10:50:00+08:00",
@@ -959,13 +1090,13 @@
     },
     {
       "name": "xKiro AI",
-      "quota": "41 个 $0 模型",
+      "quota": "42 个 $0 模型",
       "terms": "免费模型每日 500K tokens（Telegram 验证后 1M/天），30 RPM 量级（以控制台为准）",
-      "note": "含 qwen/qwen3.8-max:free；meta/muse-ember-1.1:free 于 12-23、subquadratic/subq-savant-1.4:free 于 12-25 退出",
+      "note": "含 qwen/qwen3.8-max:free；Ember（12-23）与 Savant（12-25）已退出；12-27 复测 144 个模型、$0 42 个",
       "source": "https://api.xkiro.com/v1",
-      "quotaEn": "41 $0 models",
+      "quotaEn": "42 $0 models",
       "termsEn": "Free models: 500K tokens/day (1M/day after Telegram verification), around 30 RPM (check the console)",
-      "noteEn": "Includes qwen/qwen3.8-max:free; meta/muse-ember-1.1:free left on Dec 23 and subquadratic/subq-savant-1.4:free on Dec 25"
+      "noteEn": "Includes qwen/qwen3.8-max:free; Ember (Dec 23) and Savant (Dec 25) are gone; Dec 27 check: 144 models, 42 at $0"
     },
     {
       "name": "Requesty",
@@ -1010,13 +1141,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，可用性在 0–4 个间波动",
+      "quota": "9 个 $0 模型，5 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "标 available:true 的数分钟内反复在 0–4 间跳动（仍 126 个模型、$0 共 9 个）；以调用时实测为准、勿依赖单次列表",
+      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b-a3b-reasoning、nemotron-3.5-lightning、poolside/laguna-xs-2.1、nemotron-3.5-bolt；可用性每日波动，以调用时实测为准",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models; availability swings between 0 and 4",
+      "quotaEn": "9 $0 models, 5 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "The count marked available:true jumps between 0 and 4 within minutes (still 126 models, 9 at $0); check at call time and don’t rely on a single list"
+      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b-a3b-reasoning, nemotron-3.5-lightning, poolside/laguna-xs-2.1, nemotron-3.5-bolt; availability fluctuates daily — verify at call time"
     },
     {
       "name": "GrexLabs",
@@ -1151,8 +1282,8 @@
     },
     {
       "name": "Sybil",
-      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（108/111 个标 unbilled）",
-      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (108 of 111 marked unbilled)",
+      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（107/110 个标 unbilled）",
+      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (107 of 110 marked unbilled)",
       "terms": "之后须套餐或 credits、无免费档；免费限速官方未公布（第三方称动态限流）；是否免绑卡未核实",
       "termsEn": "Afterwards a plan or credits are required, with no free tier; free limits not published (third parties report dynamic limits); card requirement unverified",
       "note": "OpenAI 兼容 api.hub.sybil.com/v1；试用 deepseek-ai/DeepSeek-V4.1-Flash-1214、zai-org/GLM-5.3-Flash；统一 API 中转，禁发敏感内容",
@@ -1168,6 +1299,37 @@
       "note": "OpenAI 兼容 proxy.gonkabroker.com/v1（另支持 Anthropic 兼容）；4 个模型，试用 deepseek-ai/DeepSeek-V4-Flash-0731、zai-org/GLM-5.3-Flash",
       "noteEn": "OpenAI-compatible at proxy.gonkabroker.com/v1 (also Anthropic-compatible); 4 models; try deepseek-ai/DeepSeek-V4-Flash-0731 and zai-org/GLM-5.3-Flash",
       "source": "https://proxy.gonkabroker.com/v1"
+    },
+    {
+      "name": "Hanzo AI",
+      "quota": "注册送少量免费额度（数字未公布）；615 个模型中 32 个标 free:true",
+      "quotaEn": "Small free credit on signup (amount not published); 615 models, 32 marked free:true",
+      "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl 及图像/语音模型",
+      "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl plus image/audio models",
+      "note": "12-27 实时列表恢复至 615 个模型、32 个标 free:true（12-25 一度 502 且无 free 模型）；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
+      "noteEn": "The Dec 27 live list is back to 615 models with 32 marked free:true (a Dec 25 check hit 502 with no free models); a third party says the free API was cancelled and moved to metered billing — check the console and do not top up; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
+      "source": "https://api.hanzo.ai/v1"
+    },
+    {
+      "name": "小红书 Dots",
+      "nameEn": "Xiaohongshu Dots",
+      "quota": "dots3-note-prev 当前免费体验、暂不收费（标价 $0.14/$0.28 每百万；无公布截止日）",
+      "quotaEn": "dots3-note-prev currently free (list price $0.14/$0.28 per million; no end date published)",
+      "terms": "512K 上下文；文本/图片/视频/音频输入；单 Key 默认 60 RPM / 1.5M TPM；手机号或小红书扫码登录建 Key",
+      "termsEn": "512K context; text/image/video/audio input; 60 RPM / 1.5M TPM per key by default; create a key via phone or Xiaohongshu QR login",
+      "note": "Base URL note3-prev-api.askdiandian.com（OpenAI /v1/chat/completions，另 Anthropic 兼容）；⚠️ 认证走 api-key 请求头、非 Bearer，接网关须确认支持自定义头；/v1/models 404，模型 ID 以官方文档为准；统一 API 中转，禁发敏感内容",
+      "noteEn": "Base URL note3-prev-api.askdiandian.com (OpenAI /v1/chat/completions; also Anthropic-compatible); ⚠️ auth uses an api-key header, not Bearer — confirm your gateway supports custom headers; /v1/models returns 404, model IDs follow the official docs; shared API proxy, do not send sensitive content",
+      "source": "https://note3-prev-api.askdiandian.com"
+    },
+    {
+      "name": "Entrim",
+      "quota": "新用户 $10 免费 credits（发放后 14 天过期）",
+      "quotaEn": "$10 free credits for new users (expires 14 days after issue)",
+      "terms": "⚠️ 须绑卡做 $1 临时授权冻结验证；邮箱验证后 7 天内领取；并非所有国家/账号可用；未付费充值不延长",
+      "termsEn": "⚠️ Card required for a $1 temporary authorization hold; claim within 7 days of email verification; not available in every country/account; a paid top-up is needed to extend",
+      "note": "OpenAI 兼容 api.entrim.ai/v1；实时 10 个模型，试用 zai-org/GLM-5.3-Flash、deepseek-ai/DeepSeek-V4.1-Flash-1214（beta）；DeepSeek 1017 两款标 deprecated、12-28 退役，勿用旧 ID；欧盟自有数据中心、官方称不训练提示词；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.entrim.ai/v1; 10 models, try zai-org/GLM-5.3-Flash and deepseek-ai/DeepSeek-V4.1-Flash-1214 (beta); the two DeepSeek 1017 models are deprecated and retire Dec 28 — do not use old IDs; EU-owned data center, vendor says prompts are not used for training; shared API proxy, do not send sensitive content",
+      "source": "https://api.entrim.ai/v1"
     }
   ],
   "deadlines": [
@@ -1220,14 +1382,6 @@
       "noteEn": "DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24; Qwen4-35B-A3B-Uncensored-Free runs through Dec 31 (1214-Free through Jan 31, 2027)"
     },
     {
-      "date": "2026-12-26",
-      "item": "WorkBuddy 国际版 Kimi K3.2 Flash 零积分最后一天",
-      "itemEn": "WorkBuddy international: Kimi K3.2 Flash free-credits offer ends today",
-      "note": "国际版官方 12-23 公告、多源核实；国内版不参加；具体截止时刻未公布",
-      "noteEn": "Announced by the international WorkBuddy account Dec 23 and cross-checked; mainland China edition not included; exact cut-off not published",
-      "source": "https://github.com/289847729/free-ai-tokens"
-    },
-    {
       "date": "2026-12-31",
       "item": "WorkBuddy 国际版 DeepSeek V4.1 Flash 零积分结束",
       "itemEn": "WorkBuddy international: DeepSeek V4.1 Flash free credits end",
@@ -1249,6 +1403,14 @@
       "itemEn": "WorkBuddy international: Hy4.1 Flash free period ends",
       "note": "以客户端模型旁扣费显示为准",
       "noteEn": "Check the billing display next to the model in the client",
+      "source": "https://github.com/289847729/free-ai-tokens"
+    },
+    {
+      "date": "2026-12-31",
+      "item": "Kimi K2 系列计划退役（kimi-k2.6 / kimi-k2.7-code）",
+      "itemEn": "Kimi K2 series scheduled to retire (kimi-k2.6 / kimi-k2.7-code)",
+      "note": "官方未公布具体日期；新用户 10-31 起已不可用；尽快迁 kimi-k3.1-pro；kimi-k3.2-flash API 暂未上线",
+      "noteEn": "Exact date not published; unavailable to new users since Oct 31; migrate to kimi-k3.1-pro; kimi-k3.2-flash is not on the API yet",
       "source": "https://github.com/289847729/free-ai-tokens"
     }
   ]
