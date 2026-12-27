@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:10:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-27</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-27/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:10:00 GMT</pubDate>
+      <description>先消耗 Sybil（全模型免费到 2027-01-01 09:00 PT，之后没有免费档）和 OpenCode Zen 的 muse-ember；Inception 明天关停；仍用 kimi-k2.6 / kimi-k2.7-code 的尽快迁到 kimi-k3.1-pro（K2 系列月底退役）；新渠道 Dots 当前免费但认证走 api-key 头、Entrim 送 $10 但须绑卡，按需再上。 (到 5 · 新增 2 · 缩水 7)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-26</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-26/</link>
