@@ -1,7 +1,144 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:10:00+08:00",
+  "updatedAt": "2026-12-28T10:00:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T10:00:00+08:00",
+      "expiring": [
+        {
+          "item": "Sybil 全模型免费结束",
+          "itemEn": "Sybil: all-model free period ends",
+          "deadline": "2027-01-01",
+          "note": "免费至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；今日实时列表 110 → 75 个模型、标 unbilled 的 107 → 72 个，目录明显缩水，试用 ID 仍在列；之后无免费档",
+          "noteEn": "Free through Jan 1, 2027, 09:00 PT; the live list shrank from 110 to 75 models today and unbilled from 107 to 72, though the trial IDs remain listed; no free tier afterwards",
+          "source": "https://api.hub.sybil.com/v1"
+        },
+        {
+          "item": "WorkBuddy 国际版 DeepSeek V4.1 Flash 零积分至 12-31；Hy4.1 Flash 限免至 2027-01-31",
+          "itemEn": "WorkBuddy international: DeepSeek V4.1 Flash free credits through Dec 31; Hy4.1 Flash through Jan 31, 2027",
+          "deadline": "2026-12-31",
+          "note": "Kimi K3.2 Flash 零积分已于 12-26 结束；以客户端模型旁扣费显示为准",
+          "noteEn": "Kimi K3.2 Flash free credits ended Dec 26; check the billing display next to the model in the client",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "12-31 领取窗口：七牛云 Conatus / 微信 AI 小程序 / 腾讯云 TokenHub / SCNet MaaS / 蚂蚁数科 DTMaaS 邀请奖励",
+          "itemEn": "Dec 31 claim windows: Qiniu Conatus / WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / Ant Digital DTMaaS invite reward",
+          "deadline": "2026-12-31",
+          "note": "领取窗口均到 12-31；DTMaaS 邀请积分 30 天有效",
+          "noteEn": "Claim windows all end Dec 31; DTMaaS invite credits are valid 30 days",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Kimi K2 系列计划 2026 年 12 月底退役",
+          "itemEn": "Kimi K2 series scheduled to retire at the end of December 2026",
+          "deadline": "2026-12-31",
+          "note": "官方未公布具体日期；新注册用户 10-31 起已不可用，存量用户用到退役；仍调 kimi-k2.6 / kimi-k2.7-code 的尽快迁 kimi-k3.1-pro；kimi-k3.2-flash API 暂未上线、须联系销售",
+          "noteEn": "Exact date not published; unavailable to new users since Oct 31, existing users keep access until retirement; migrate kimi-k2.6 / kimi-k2.7-code to kimi-k3.1-pro; kimi-k3.2-flash is not on the API yet — contact sales",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Ember 1.1 / SubQ Savant 1.4（免费窗口已过）",
+          "itemEn": "Ember 1.1 / SubQ Savant 1.4 (free window over)",
+          "deadline": "随时可能下线",
+          "note": "OpenCode Zen 的 muse-ember-1.1-free 仍在（免费池 9 个）；xKiro 的 Ember 12-23、Savant 12-25 均已退出；OpenRouter / Kilo 无 Ember",
+          "noteEn": "OpenCode Zen still lists muse-ember-1.1-free (9 free models); xKiro has dropped both Ember (Dec 23) and Savant (Dec 25); OpenRouter and Kilo have no Ember",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "蚂蚁数科 DTMaaS",
+          "nameEn": "Ant Digital DTMaaS",
+          "quota": "Token Plan 新客免费版 1,000 Credits（¥0，新客限领一次，官方估算约 2,000 次文本对话）；注册后 24 小时内绑邀请码双方各再得 2,000 Credits（本轮至 12-31，邀请积分 30 天有效）",
+          "quotaEn": "Token Plan new-customer free tier: 1,000 Credits (¥0, once per new customer; vendor estimate ~2,000 text chats); bind an invite code within 24 hours of signup for 2,000 more Credits for both sides (this round through Dec 31; invite credits valid 30 days)",
+          "validity": "本轮邀请奖励至 2026-12-31；邀请积分 30 天有效",
+          "validityEn": "Invite reward round through Dec 31, 2026; invite credits valid 30 days",
+          "gate": "支付宝/手机号登录；⚠️ 须用 Token Plan for Agent 专属 Key（按量付费 Key 不抵扣积分）",
+          "gateEn": "Alipay/phone login; ⚠️ requires a Token Plan for Agent dedicated key (pay-as-you-go keys do not draw on credits)",
+          "note": "OpenAI 兼容 https://maas-api.antdigital.com/v1；/v1/models 需 Key、实时列表未核实，模型以控制台为准；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://maas-api.antdigital.com/v1; /v1/models needs a key and the live list is unverified — model IDs follow the console; shared API proxy, do not send sensitive content",
+          "source": "https://maas-api.antdigital.com/v1"
+        },
+        {
+          "name": "Liquid AI",
+          "quota": "个人工作区一次性 $2 试用额度、364 天有效、免绑卡",
+          "quotaEn": "One-time $2 trial credit per personal workspace, valid 364 days, no card required",
+          "validity": "364 天",
+          "validityEn": "364 days",
+          "gate": "免绑卡；官方定价页口径为每新组织 $2（略有出入，以控制台为准）；用完/过期后暂停直至绑卡",
+          "gateEn": "No card; the pricing page says $2 per new organization (slight discrepancy — check the console); pauses when used up or expired until a card is added",
+          "note": "OpenAI 兼容 https://api.liquid.ai/openai/v1；试用 lfm3-1.7b（262K 上下文）；/v1/models 需 Key、实时列表未核实；小模型为主，无长期免费层",
+          "noteEn": "OpenAI-compatible at https://api.liquid.ai/openai/v1; try lfm3-1.7b (262K context); /v1/models needs a key and the live list is unverified; mostly small models, no permanent free tier",
+          "source": "https://api.liquid.ai/openai/v1"
+        },
+        {
+          "name": "Munito AI",
+          "quota": "Free 档 $0；每组织每模型每日：deepseek-ai/deepseek-v4.1-flash-1214 / -1017 / zai-org/glm-5.3-flash 各 100 万 Tokens，其余聊天模型各 400 万 Tokens/天",
+          "quotaEn": "Free tier $0; per organization, per model, per day: deepseek-ai/deepseek-v4.1-flash-1214 / -1017 / zai-org/glm-5.3-flash get 1M tokens each, other chat models 4M tokens each per day",
+          "validity": "每日重置（00:00 UTC）；未公布结束日期",
+          "validityEn": "Daily reset (00:00 UTC); no end date published",
+          "gate": "免绑卡、须验证手机号；单请求 ≤256K；免费档走闲置算力、低优先级、可能 503",
+          "gateEn": "No card, phone verification required; single request ≤256K; free tier runs on idle compute at low priority and may return 503",
+          "note": "OpenAI / Anthropic 双兼容 https://api.munito.ai/inference/v1；实时 11 个模型、试用 ID 均在列；欧盟托管、官方称不训练；统一 API 中转，禁发敏感内容",
+          "noteEn": "OpenAI- and Anthropic-compatible at https://api.munito.ai/inference/v1; 11 models in the live list, trial IDs all listed; EU-hosted, vendor says it does not train on prompts; shared API proxy, do not send sensitive content",
+          "source": "https://api.munito.ai/inference/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "已关停：Inception Mercury API 今日（12-28）关停",
+          "itemEn": "Shut down: Inception Mercury API went offline today, Dec 28",
+          "detail": "今晨实时 /v1/models 仍返回 4 个模型（含 mercury-3），但官方 wind-down 口径为今日彻底关停；关停后 API 与平台数据均不可访问——100M 免费额度与数据尽快用完/导出，勿再新接入；已从 deadlines 移除",
+          "detailEn": "The live /v1/models still returned 4 models (including mercury-3) this morning, but the official wind-down calls for a full shutdown today; after that the API and platform data are inaccessible — use/export the 100M free tokens and data now and do not integrate anew; removed from deadlines",
+          "source": "https://api.inceptionlabs.ai/v1"
+        },
+        {
+          "item": "Sybil 目录缩水：110 → 75 个模型",
+          "itemEn": "Sybil catalogue shrinks: 110 → 75 models",
+          "detail": "标 unbilled:true 的 107 → 72 个；全模型仍免费至 2027-01-01 09:00 PT、之后无免费档；试用 ID 仍在列；优先消耗",
+          "detailEn": "Models marked unbilled:true fell from 107 to 72; all models remain free through Jan 1, 2027, 09:00 PT with no free tier afterwards; trial IDs are still listed — use them first",
+          "source": "https://api.hub.sybil.com/v1"
+        },
+        {
+          "item": "Coarena 目录恢复：0 → 8 个模型，$0 共 5 个",
+          "itemEn": "Coarena recovers: 0 → 8 models, 5 at $0",
+          "detail": "12-26 曾清空为 0，今日恢复 8 个模型、计价 $0 的 5 个：deepseek-v4-1-flash-1017 回归，另 gpt-6-1-sol / gpt-6-1-terra / gpt-6-2-sol / gpt-6-luna；已重新放回「当前有效」",
+          "detailEn": "After hitting 0 models on Dec 26 it recovered to 8 models with 5 at $0: deepseek-v4-1-flash-1017 is back, plus gpt-6-1-sol / gpt-6-1-terra / gpt-6-2-sol / gpt-6-luna; restored to Current Offers",
+          "source": "https://coarena.ai/api/v1"
+        },
+        {
+          "item": "xKiro / OrcaRouter / BlockRun 变动",
+          "itemEn": "xKiro / OrcaRouter / BlockRun moves",
+          "detail": "xKiro 144 → 148 个模型，$0 42 → 46 个；OrcaRouter 220 → 222 个，免费 ID 3 → 4 个（新增 orcarouter/free-tier）；BlockRun 可用 $0 模型 5 → 3 个（nvidia/nemotron-3-nano-omni-30b-a3b-reasoning、nvidia/nemotron-3.5-lightning、poolside/laguna-xs-2.1），仍 126 个模型、$0 共 9 个",
+          "detailEn": "xKiro 144 → 148 models, $0 models 42 → 46; OrcaRouter 220 → 222, free IDs 3 → 4 (added orcarouter/free-tier); BlockRun usable $0 models 5 → 3 (nvidia/nemotron-3-nano-omni-30b-a3b-reasoning, nvidia/nemotron-3.5-lightning, poolside/laguna-xs-2.1), still 126 models and 9 at $0",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "其他变动",
+          "itemEn": "Other moves",
+          "detail": "OpenRouter 495 → 496（:free 仍 15）；Kilo 485 → 486（isFree 仍 15）；Openference 76 → 77（免费仍 2 个）；Requesty 839 → 841（$0 仍 4）；Hanzo AI 615 → 616（free 仍 32）；Neuralwatt 27 → 26（glm-5.3-flash 仍在列）；Entrim 的 DeepSeek 1017 两款今日退役日仍在列表，勿再新接入旧 ID；Malibu 公开目录仍不可达；Novita 连续 24 天 503",
+          "detailEn": "OpenRouter 495 → 496 (:free still 15); Kilo 485 → 486 (isFree still 15); Openference 76 → 77 (still 2 free); Requesty 839 → 841 (still 4 $0); Hanzo AI 615 → 616 (free still 32); Neuralwatt 27 → 26 (glm-5.3-flash still listed); Entrim’s two DeepSeek 1017 models are still listed on their retirement day — do not integrate the old IDs; Malibu catalogue still unreachable; Novita has returned 503 for 24 straight days",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "其余无变化",
+          "itemEn": "Everything else unchanged",
+          "detail": "OpenCode Zen 145（免费 9 个，muse-ember-1.1-free 仍在）；Vaaya 349（免费 ID 9）；GrexLabs 304（:free 21）；Void 99（53 个 free 档）；OVHcloud 33；Kado 1；Dahl 3；Pollinations openai-fast 在列；LLM7.io 80（免费档 6）；Berget 15；Plugsky 47（free 2）；cheapllm.shop 4；Synap 19；Vercel 574（$0 6）；Gonka Broker 4；Entrim 10",
+          "detailEn": "OpenCode Zen 145 (9 free, muse-ember-1.1-free remains); Vaaya 349 (9 free IDs); GrexLabs 304 (:free 21); Void 99 (53 on free tiers); OVHcloud 33; Kado 1; Dahl 3; Pollinations openai-fast listed; LLM7.io 80 (6 free); Berget 15; Plugsky 47 (2 free); cheapllm.shop 4; Synap 19; Vercel 574 (6 $0); Gonka Broker 4; Entrim 10",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "先消耗 Sybil（免费到 2027-01-01 09:00 PT，之后无免费档；目录已从 110 缩到 75，试用 ID 还在）；Inception 今日关停，尽快导出数据；12-31 前把七牛 / TokenHub / SCNet 与蚂蚁数科 DTMaaS 邀请奖励领掉；新渠道里 Munito AI 最值得试（多个模型每天各 100 万–400 万 Tokens，免费档走闲置算力、可能 503）。",
+      "actionEn": "Use Sybil first (free through Jan 1, 2027, 09:00 PT, then no free tier; the catalogue shrank from 110 to 75 models, though trial IDs remain listed); Inception shut down today, so export your data now; claim Qiniu / TokenHub / SCNet and the Ant Digital DTMaaS invite reward before Dec 31; among the new listings Munito AI is the best bet (1M–4M tokens/day per model, on idle compute and possibly 503).",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://maas-api.antdigital.com/v1",
+        "https://api.liquid.ai/openai/v1",
+        "https://api.munito.ai/inference/v1"
+      ]
+    },
     {
       "date": "2026-12-27",
       "generatedAt": "2026-12-27T09:10:00+08:00",
@@ -1090,13 +1227,13 @@
     },
     {
       "name": "xKiro AI",
-      "quota": "42 个 $0 模型",
+      "quota": "46 个 $0 模型",
       "terms": "免费模型每日 500K tokens（Telegram 验证后 1M/天），30 RPM 量级（以控制台为准）",
-      "note": "含 qwen/qwen3.8-max:free；Ember（12-23）与 Savant（12-25）已退出；12-27 复测 144 个模型、$0 42 个",
+      "note": "含 qwen/qwen3.8-max:free；Ember（12-23）与 Savant（12-25）已退出；12-28 复测 148 个模型、$0 46 个",
       "source": "https://api.xkiro.com/v1",
-      "quotaEn": "42 $0 models",
+      "quotaEn": "46 $0 models",
       "termsEn": "Free models: 500K tokens/day (1M/day after Telegram verification), around 30 RPM (check the console)",
-      "noteEn": "Includes qwen/qwen3.8-max:free; Ember (Dec 23) and Savant (Dec 25) are gone; Dec 27 check: 144 models, 42 at $0"
+      "noteEn": "Includes qwen/qwen3.8-max:free; Ember (Dec 23) and Savant (Dec 25) are gone; Dec 28 check: 148 models, 46 at $0"
     },
     {
       "name": "Requesty",
@@ -1141,13 +1278,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，5 个标 available:true",
+      "quota": "9 个 $0 模型，3 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "可用：nemotron-3-super-120b、nemotron-3-nano-omni-30b-a3b-reasoning、nemotron-3.5-lightning、poolside/laguna-xs-2.1、nemotron-3.5-bolt；可用性每日波动，以调用时实测为准",
+      "note": "可用：nemotron-3-nano-omni-30b-a3b-reasoning、nemotron-3.5-lightning、poolside/laguna-xs-2.1；仍 126 个模型、$0 共 9 个；以调用时实测为准",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models, 5 marked available:true",
+      "quotaEn": "9 $0 models, 3 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "Available: nemotron-3-super-120b, nemotron-3-nano-omni-30b-a3b-reasoning, nemotron-3.5-lightning, poolside/laguna-xs-2.1, nemotron-3.5-bolt; availability fluctuates daily — verify at call time"
+      "noteEn": "Available: nemotron-3-nano-omni-30b-a3b-reasoning, nemotron-3.5-lightning, poolside/laguna-xs-2.1; still 126 models and 9 at $0; verify at call time"
     },
     {
       "name": "GrexLabs",
@@ -1161,13 +1298,13 @@
     },
     {
       "name": "OrcaRouter",
-      "quota": "3 个免费 ID（orcarouter/free、deepseek-v4.1-flash-1214-free、glm-5.3-flash-free）",
+      "quota": "4 个免费 ID（orcarouter/free、orcarouter/free-tier、deepseek-v4.1-flash-1214-free、glm-5.3-flash-free）",
       "terms": "10 RPM / 50 次每天（累计付费 $20 后 20 RPM / 800 次/天）",
-      "note": "须绑定有历史的 GitHub 账号或已有付费记录；免绑卡",
+      "note": "须绑定有历史的 GitHub 账号或已有付费记录；免绑卡；12-28 复测 222 个模型、免费 ID 3 → 4（新增 orcarouter/free-tier）",
       "source": "https://api.orcarouter.ai/v1",
-      "quotaEn": "3 free IDs (orcarouter/free, deepseek-v4.1-flash-1214-free, glm-5.3-flash-free)",
+      "quotaEn": "4 free IDs (orcarouter/free, orcarouter/free-tier, deepseek-v4.1-flash-1214-free, glm-5.3-flash-free)",
       "termsEn": "10 RPM / 50 requests/day (20 RPM / 800/day after $20 lifetime spend)",
-      "noteEn": "Requires a GitHub account with history or prior payment; no card required"
+      "noteEn": "Requires a GitHub account with history or prior payment; no card required; Dec 28 check: 222 models, free IDs 3 → 4 (added orcarouter/free-tier)"
     },
     {
       "name": "Inferaft",
@@ -1282,8 +1419,8 @@
     },
     {
       "name": "Sybil",
-      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（107/110 个标 unbilled）",
-      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (107 of 110 marked unbilled)",
+      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（72/75 个标 unbilled）",
+      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (72 of 75 marked unbilled)",
       "terms": "之后须套餐或 credits、无免费档；免费限速官方未公布（第三方称动态限流）；是否免绑卡未核实",
       "termsEn": "Afterwards a plan or credits are required, with no free tier; free limits not published (third parties report dynamic limits); card requirement unverified",
       "note": "OpenAI 兼容 api.hub.sybil.com/v1；试用 deepseek-ai/DeepSeek-V4.1-Flash-1214、zai-org/GLM-5.3-Flash；统一 API 中转，禁发敏感内容",
@@ -1302,8 +1439,8 @@
     },
     {
       "name": "Hanzo AI",
-      "quota": "注册送少量免费额度（数字未公布）；615 个模型中 32 个标 free:true",
-      "quotaEn": "Small free credit on signup (amount not published); 615 models, 32 marked free:true",
+      "quota": "注册送少量免费额度（数字未公布）；616 个模型中 32 个标 free:true",
+      "quotaEn": "Small free credit on signup (amount not published); 616 models, 32 marked free:true",
       "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl 及图像/语音模型",
       "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl plus image/audio models",
       "note": "12-27 实时列表恢复至 615 个模型、32 个标 free:true（12-25 一度 502 且无 free 模型）；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
@@ -1330,17 +1467,50 @@
       "note": "OpenAI 兼容 api.entrim.ai/v1；实时 10 个模型，试用 zai-org/GLM-5.3-Flash、deepseek-ai/DeepSeek-V4.1-Flash-1214（beta）；DeepSeek 1017 两款标 deprecated、12-28 退役，勿用旧 ID；欧盟自有数据中心、官方称不训练提示词；统一 API 中转，禁发敏感内容",
       "noteEn": "OpenAI-compatible at api.entrim.ai/v1; 10 models, try zai-org/GLM-5.3-Flash and deepseek-ai/DeepSeek-V4.1-Flash-1214 (beta); the two DeepSeek 1017 models are deprecated and retire Dec 28 — do not use old IDs; EU-owned data center, vendor says prompts are not used for training; shared API proxy, do not send sensitive content",
       "source": "https://api.entrim.ai/v1"
+    },
+    {
+      "name": "蚂蚁数科 DTMaaS",
+      "nameEn": "Ant Digital DTMaaS",
+      "quota": "Token Plan 新客免费版 1,000 Credits（¥0，限领一次）；24 小时内绑邀请码双方各再得 2,000",
+      "quotaEn": "Token Plan new-customer free tier: 1,000 Credits (¥0, once per customer); bind an invite code within 24 hours for 2,000 more for both sides",
+      "terms": "支付宝/手机号登录；⚠️ 须用 Token Plan for Agent 专属 Key（按量付费 Key 不抵扣积分）；邀请奖励本轮至 12-31，邀请积分 30 天有效",
+      "termsEn": "Alipay/phone login; ⚠️ requires a Token Plan for Agent dedicated key (pay-as-you-go keys do not draw on credits); invite round through Dec 31, invite credits valid 30 days",
+      "note": "OpenAI 兼容 maas-api.antdigital.com/v1；/v1/models 需 Key、实时列表未核实，模型以控制台为准；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at maas-api.antdigital.com/v1; /v1/models needs a key and the live list is unverified — model IDs follow the console; shared API proxy, do not send sensitive content",
+      "source": "https://maas-api.antdigital.com/v1"
+    },
+    {
+      "name": "Liquid AI",
+      "quota": "个人工作区一次性 $2 试用额度（364 天有效、免绑卡）",
+      "quotaEn": "One-time $2 trial credit per personal workspace (valid 364 days, no card)",
+      "terms": "免绑卡；定价页口径为每新组织 $2（略有出入，以控制台为准）；用完/过期后暂停直至绑卡；无长期免费层",
+      "termsEn": "No card; pricing page says $2 per new organization (slight discrepancy — check the console); pauses when used up or expired until a card is added; no permanent free tier",
+      "note": "OpenAI 兼容 api.liquid.ai/openai/v1；试用 lfm3-1.7b（262K 上下文）；/v1/models 需 Key、实时列表未核实；小模型为主",
+      "noteEn": "OpenAI-compatible at api.liquid.ai/openai/v1; try lfm3-1.7b (262K context); /v1/models needs a key and the live list is unverified; mostly small models",
+      "source": "https://api.liquid.ai/openai/v1"
+    },
+    {
+      "name": "Munito AI",
+      "quota": "Free 档 $0；每组织每模型每日 100 万–400 万 Tokens（DeepSeek V4.1 Flash 1214/1017、GLM-5.3-Flash 各 100 万，其余聊天模型各 400 万）",
+      "quotaEn": "Free tier $0; 1M–4M tokens per organization per model per day (DeepSeek V4.1 Flash 1214/1017 and GLM-5.3-Flash 1M each, other chat models 4M each)",
+      "terms": "免绑卡、须验证手机号；00:00 UTC 重置；单请求 ≤256K；免费档走闲置算力、低优先级、可能 503",
+      "termsEn": "No card, phone verification required; resets 00:00 UTC; single request ≤256K; free tier runs on idle compute at low priority and may return 503",
+      "note": "OpenAI / Anthropic 双兼容 api.munito.ai/inference/v1；实时 11 个模型、试用 ID 均在列；欧盟托管、官方称不训练；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI- and Anthropic-compatible at api.munito.ai/inference/v1; 11 models in the live list with all trial IDs; EU-hosted, vendor says it does not train on prompts; shared API proxy, do not send sensitive content",
+      "source": "https://api.munito.ai/inference/v1"
+    },
+    {
+      "name": "Coarena",
+      "quota": "每日 $5 模型用量；5 个 $0 模型（目录恢复至 8 个模型）",
+      "quotaEn": "$5 of model usage/day; 5 $0 models (catalogue recovered to 8 models)",
+      "terms": "30 RPM / 2 并发；免绑卡",
+      "termsEn": "30 RPM / 2 concurrent; no card required",
+      "note": "12-26 目录曾清空为 0，12-28 恢复 8 个模型 / 5 个 $0：deepseek-v4-1-flash-1017 回归、gpt-6-1-sol、gpt-6-1-terra、gpt-6-2-sol、gpt-6-luna；提示词可能被存储用于 arena 数据，禁发敏感内容；额度以控制台为准",
+      "noteEn": "The catalogue hit 0 models on Dec 26 and recovered to 8 models with 5 at $0 on Dec 28: deepseek-v4-1-flash-1017 is back, plus gpt-6-1-sol, gpt-6-1-terra, gpt-6-2-sol, gpt-6-luna; prompts may be stored for arena data — do not send sensitive content; quota subject to the console",
+      "source": "https://coarena.ai/api/v1"
     }
   ],
   "deadlines": [
-    {
-      "date": "2026-12-28",
-      "item": "Inception Mercury API 彻底关停",
-      "note": "1 亿免费额度须在关停前用完",
-      "source": "https://github.com/289847729/free-ai-tokens",
-      "itemEn": "Inception Mercury API shuts down",
-      "noteEn": "Use up the 100M free tokens before the shutdown"
-    },
     {
       "date": "2026-12-31",
       "item": "七牛云 Conatus 活动结束",
@@ -1412,6 +1582,14 @@
       "note": "官方未公布具体日期；新用户 10-31 起已不可用；尽快迁 kimi-k3.1-pro；kimi-k3.2-flash API 暂未上线",
       "noteEn": "Exact date not published; unavailable to new users since Oct 31; migrate to kimi-k3.1-pro; kimi-k3.2-flash is not on the API yet",
       "source": "https://github.com/289847729/free-ai-tokens"
+    },
+    {
+      "date": "2026-12-31",
+      "item": "蚂蚁数科 DTMaaS 邀请奖励本轮截止",
+      "itemEn": "Ant Digital DTMaaS invite reward round ends",
+      "note": "注册后 24 小时内绑邀请码双方各得 2,000 Credits；邀请积分 30 天有效",
+      "noteEn": "Bind an invite code within 24 hours of signup for 2,000 Credits for both sides; invite credits valid 30 days",
+      "source": "https://maas-api.antdigital.com/v1"
     }
   ]
 }
