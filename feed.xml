@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Free AI token offers, limited-time deals, price cuts and shutdowns — tracked daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token Deals Daily — Dec 28, 2026</title>
+      <link>https://dailytokenshow.com/reports/2026-12-28/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/reports/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
+      <description>Use Sybil first (free through Jan 1, 2027, 09:00 PT, then no free tier; the catalogue shrank from 110 to 75 models, though trial IDs remain listed); Inception shut down today, so export your data now; claim Qiniu / TokenHub / SCNet and the Ant Digital DTMaaS invite reward before Dec 31; among the new listings Munito AI is the best bet (1M–4M tokens/day per model, on idle compute and possibly 503). (5 expiring · 3 new · 6 shrunk)</description>
+    </item>
     <item>
       <title>AI Token Deals Daily — Dec 27, 2026</title>
       <link>https://dailytokenshow.com/reports/2026-12-27/</link>
