@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-28</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-28/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
+      <description>先消耗 Sybil（免费到 2027-01-01 09:00 PT，之后无免费档；目录已从 110 缩到 75，试用 ID 还在）；Inception 今日关停，尽快导出数据；12-31 前把七牛 / TokenHub / SCNet 与蚂蚁数科 DTMaaS 邀请奖励领掉；新渠道里 Munito AI 最值得试（多个模型每天各 100 万–400 万 Tokens，免费档走闲置算力、可能 503）。 (到 5 · 新增 3 · 缩水 6)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-27</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-27/</link>
