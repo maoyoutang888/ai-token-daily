@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-29</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-29/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 02:30:00 GMT</pubDate>
+      <description>12-31 只剩 2 天：先领七牛 / 微信 / TokenHub / SCNet 与蚂蚁 DTMaaS 邀请奖励；Sybil 免费到 2027-01-01 09:00 PT（目录缩到 74、试用 ID 仍在）优先消耗；新渠道 Moark 每天 100 次免费调用（Gitee 登录、手机号验证）可作新兜底；Aion Labs 每天 2 万 tokens 但新号须绑卡，按需再上。 (到 5 · 新增 2 · 缩水 5)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-28</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-28/</link>
