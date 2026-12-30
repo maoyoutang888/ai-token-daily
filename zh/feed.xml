@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2026-12-30</title>
+      <link>https://dailytokenshow.com/zh/reports/2026-12-30/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
+      <description>12-31 明天截止：先把七牛 / 微信 / TokenHub / SCNet 与蚂蚁 DTMaaS 邀请奖励领掉；硅基流动中国站旧 Key 将于 1-1 统一失效，今天就去新建并替换；Sybil 免费到 1-1 09:00 PT，优先消耗；新渠道里 BazaarLink（每天 60/120 加权单位、5 个免费模型）与 CLōD（每天 50 次 / 20 万 tokens）都免绑卡，可先试。 (到 5 · 新增 3 · 缩水 5)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-29</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-29/</link>
