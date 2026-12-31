@@ -1,7 +1,176 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:00:00+08:00",
+  "updatedAt": "2026-12-31T09:10:00+08:00",
   "episodes": [
+    {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T09:10:00+08:00",
+      "expiring": [
+        {
+          "item": "12-31 今日最后一天：微信 AI 小程序成长计划 / 腾讯云 TokenHub / 超算互联网 SCNet MaaS / 蚂蚁数科 DTMaaS 邀请奖励",
+          "itemEn": "Last day (Dec 31): WeChat AI Mini Program / Tencent Cloud TokenHub / SCNet MaaS / Ant Digital DTMaaS invite reward",
+          "deadline": "2026-12-31",
+          "note": "报名、领取新用户包或绑定邀请码均须今天完成；TokenHub 每语言模型 100 万 Tokens 自领取起 1 年有效；七牛云 Conatus 已延期，不再列入今日截止",
+          "noteEn": "Sign up, claim the new-user pack, or bind the invite code today. Each TokenHub language model comes with 1M tokens valid for one year from claim. Qiniu Conatus has been extended and is no longer due today.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "WorkBuddy 国际版 DeepSeek V4.1 Flash 零积分 / 华为码道每日签到 今日截止",
+          "itemEn": "WorkBuddy international DeepSeek V4.1 Flash free credits and Huawei Coder daily check-in end today",
+          "deadline": "2026-12-31",
+          "note": "WorkBuddy 以客户端模型旁扣费显示为准，Hy4.1 Flash 另至 2027-01-31；华为码道签到的奖励与规则以官方活动页为准",
+          "noteEn": "For WorkBuddy, check the billing shown next to the model in the client; Hy4.1 Flash runs through Jan 31, 2027. For Huawei Coder check-in rewards and rules, see the official campaign page.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Openference Qwen4-35B-A3B-Uncensored-Free 免费到期",
+          "itemEn": "Openference Qwen4-35B-A3B-Uncensored-Free free window ends",
+          "deadline": "2026-12-31",
+          "note": "DeepSeek-V4.1-Flash-1214-Free 仍免费至 2027-01-31；全库 80 → 77 个模型、免费仍 2 个",
+          "noteEn": "DeepSeek-V4.1-Flash-1214-Free remains free through Jan 31, 2027; the catalog shrank from 80 to 77 models and free entries are still 2",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "PiRouter 新年活动免费模型（openai/gpt-6.2-sol-free）",
+          "itemEn": "PiRouter New Year promo free model (openai/gpt-6.2-sol-free)",
+          "deadline": "2026-12-31",
+          "note": "12-29 至 12-31，今日最后一天，时区未公布；登录后 $0 余额可调、免绑卡；openai/gpt-6.3-astra-free 仅 Tier 2+（累计付费 $50）",
+          "noteEn": "Dec 29–31, last day today; time zone not published. Callable with a $0 balance after login, no card required; openai/gpt-6.3-astra-free is Tier 2+ only (requires $50 cumulative spend).",
+          "source": "https://api.pirouter.ai/v1"
+        },
+        {
+          "item": "Sybil 全模型免费结束",
+          "itemEn": "Sybil: all-model free period ends",
+          "deadline": "2027-01-01",
+          "note": "免费至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；今日 73 个模型中 70 个标 unbilled，试用 ID 仍在列；之后须套餐或 credits、无免费档",
+          "noteEn": "Free through Jan 1, 2027, 09:00 PT; 70 of 73 models are marked unbilled today and the trial IDs remain listed; afterwards a plan or credits are required, with no free tier",
+          "source": "https://api.hub.sybil.com/v1"
+        },
+        {
+          "item": "硅基流动 SiliconFlow 中国站旧 API Key 统一失效",
+          "itemEn": "SiliconFlow China legacy API keys are invalidated",
+          "deadline": "2027-01-01",
+          "note": "2026-12-09 20:00 前创建的旧版 Key 明天统一失效清理（仅 siliconflow.cn）；今天在控制台新建、替换配置后再删旧 Key",
+          "noteEn": "Legacy keys created before Dec 9, 2026, 20:00 stop working tomorrow and will be cleaned up (siliconflow.cn only); create a new key today, update your configs, then delete the old one",
+          "source": "https://docs.siliconflow.cn/docs/release-notes/overview"
+        },
+        {
+          "item": "Kimi K2 系列计划 2026 年 12 月底退役",
+          "itemEn": "Kimi K2 series is slated to retire at the end of December 2026",
+          "deadline": "2026-12-31",
+          "note": "官方未公布具体日期；新注册用户 10-31 起已不可用；仍调 kimi-k2.6 / kimi-k2.7-code 的尽快迁 kimi-k3.1-pro；kimi-k3.2-flash API 暂未上线",
+          "noteEn": "No exact date has been published; newly registered users have been unable to use it since Oct 31; migrate kimi-k2.6 / kimi-k2.7-code to kimi-k3.1-pro now; the kimi-k3.2-flash API is not live yet",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "System Duo（vLLM Semantic Router）",
+          "nameEn": "System Duo (vLLM Semantic Router)",
+          "quota": "免费 Key：每 Key 每日 200 万次请求 / 100 亿 Tokens，720 RPM、30M TPM、16 并发",
+          "quotaEn": "Free key: 2M requests and 10B tokens per day per key, 720 RPM, 30M TPM, 16 concurrent requests",
+          "validity": "未公布结束日期；限额可随时调整",
+          "validityEn": "End date not published; limits may change at any time",
+          "gate": "免注册、免绑卡；一键生成免费 Key（只显示一次）",
+          "gateEn": "No signup or card required; generate a free key in one click (shown only once)",
+          "note": "OpenAI / Anthropic 双兼容 https://app.vllm-sr.ai/v1；实时 14 个模型，试用 vllm-sr/auto（官方称路由至 Kimi K3.1 Pro / DeepSeek V4.1 Flash）；⚠️ 仅限研究与评估、禁商用，请求会被记录，禁发敏感内容",
+          "noteEn": "OpenAI- and Anthropic-compatible at https://app.vllm-sr.ai/v1; 14 live models, try vllm-sr/auto (officially routes to Kimi K3.1 Pro / DeepSeek V4.1 Flash); for research and evaluation only, no commercial use, requests are logged, and do not send sensitive content",
+          "source": "https://app.vllm-sr.ai/v1"
+        },
+        {
+          "name": "PiRouter",
+          "quota": "新年活动：openai/gpt-6.2-sol-free 登录后 $0 余额可调；免费 ID 共 3 个",
+          "quotaEn": "New Year promo: openai/gpt-6.2-sol-free is callable with a $0 balance after login; 3 free IDs listed",
+          "validity": "2026-12-29 至 12-31（今日最后一天；时区未公布）",
+          "validityEn": "Dec 29–31, 2026 (last day today; time zone not published)",
+          "gate": "免绑卡；需登录；openai/gpt-6.3-astra-free 仅 Tier 2+（累计付费 $50 解锁）",
+          "gateEn": "No card required; login required; openai/gpt-6.3-astra-free is Tier 2+ only (requires $50 cumulative spend)",
+          "note": "OpenAI 兼容 https://api.pirouter.ai/v1；实测 63 个模型、免费 ID 3 个；免费限速官方未公布；第三方路由，模型真实性自测；禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.pirouter.ai/v1; 63 models and 3 free IDs observed; free-tier rate limits not published; third-party router, verify models yourself; do not send sensitive content",
+          "source": "https://api.pirouter.ai/v1"
+        },
+        {
+          "name": "SuperToken",
+          "quota": "免费档全站共享每日 2 亿 Tokens（00:00 UTC 重置）",
+          "quotaEn": "Free tier shares 200M tokens per day site-wide (resets 00:00 UTC)",
+          "validity": "未公布结束日期",
+          "validityEn": "End date not published",
+          "gate": "免绑卡；须注册并创建个人 Key（共享公开 Key 已退役）",
+          "gateEn": "No card required; register and create a personal key (the shared public key is retired)",
+          "note": "OpenAI / Anthropic 双兼容 https://std.ai.id/v1；试用 supertoken/deepseek-v4.1-flash、supertoken/GLM-5.3-Flash；/v1/models 需 Key、实时列表未核实；共享额度可能日内耗尽报 429；禁发敏感内容",
+          "noteEn": "OpenAI- and Anthropic-compatible at https://std.ai.id/v1; try supertoken/deepseek-v4.1-flash and supertoken/GLM-5.3-Flash; /v1/models requires a key and the live list is unverified; the shared allowance may run out during the day and return 429; do not send sensitive content",
+          "source": "https://std.ai.id/v1"
+        },
+        {
+          "name": "Heli",
+          "quota": ":free 模型 13 个（含 z-ai/glm-5.3:free、google/gemma-4-31b-it:free）；10 RPM / 100 次/天",
+          "quotaEn": "13 :free models (including z-ai/glm-5.3:free and google/gemma-4-31b-it:free); 10 RPM / 100 requests per day",
+          "validity": "未公布结束日期；免费模型可无通知转付费",
+          "validityEn": "End date not published; free models may switch to paid without notice",
+          "gate": "邮箱验证后 $0 余额可调、免绑卡",
+          "gateEn": "Email verification required; callable with a $0 balance, no card required",
+          "note": "OpenAI 兼容 https://getheli.ru/v1；⚠️ 今日官网与 /v1/models 直连超时、实时列表未核实；俄语站；禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://getheli.ru/v1; the website and /v1/models timed out today, so the live list is unverified; Russian-language site; do not send sensitive content",
+          "source": "https://getheli.ru/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "七牛云 Conatus 领取窗口延长至 2027-01-31",
+          "itemEn": "Qiniu Conatus campaign extended through Jan 31, 2027",
+          "detail": "官方活动页今日显示活动期为 2026-10-24 至 2027-01-31 23:59（原截止 12-31）；实名后每日 1 亿 Tokens、单笔充值 >¥100 后升至每日 10 亿不变；额度用尽直接报错、不转按量计费；截止清单已同步更新",
+          "detailEn": "The official campaign page now shows Oct 24, 2026, through Jan 31, 2027, 23:59 (previously Dec 31). Verified users still get 1B tokens/day, rising to 10B/day after a single top-up over ¥100. When the quota runs out, requests fail instead of switching to metered billing. The deadline list is updated.",
+          "source": "https://www.qiniu.com/ai/model/qiniu/conatus-free"
+        },
+        {
+          "item": "阿里云百炼免费额度再收缩：12-23 起 75 个模型不再发新人额度",
+          "itemEn": "Alibaba Cloud Model Studio cuts new-user free quota for 75 more models (effective Dec 23)",
+          "detail": "官方《已下架的免费额度》2026-12-23 新增 75 个模型（含 glm-5.3、MiniMax-M2.5、qwen3.7-plus、qwen3.5-35b-a3b）；此后新开通用户不再发放这批新人额度；已领额度仍可照旧用到耗尽或 90 天到期",
+          "detailEn": "On Dec 23, 2026, the official retired free-quota list added 75 models (including glm-5.3, MiniMax-M2.5, qwen3.7-plus, and qwen3.5-35b-a3b); accounts opened after that no longer get these new-user allowances. Quotas already claimed remain usable until exhausted or until their 90-day expiry.",
+          "source": "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota"
+        },
+        {
+          "item": "OpenCode Zen 免费池 9 → 10，新增 crux-alpha-free",
+          "itemEn": "OpenCode Zen free pool grows from 9 to 10 with crux-alpha-free",
+          "detail": "全库 145 → 144 个模型；免费池新增 crux-alpha-free，muse-ember-1.1-free 仍在；免注册、免 Key、免绑卡，共享免费池仍易遇 429",
+          "detailEn": "The catalog went from 145 to 144 models. crux-alpha-free joins the free pool while muse-ember-1.1-free remains; no signup, key, or card is required, and the shared free pool still often returns 429.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "多平台模型数变化：Hanzo / Plugsky / Void / BazaarLink / LLM7 / Vercel / Openference",
+          "itemEn": "Model counts move at Hanzo / Plugsky / Void / BazaarLink / LLM7 / Vercel / Openference",
+          "detail": "Hanzo AI 610 → 621（free:true 仍 34）；Plugsky 42 → 44（free 仍 2）；Void AI 99 → 100（free 仍 53）；BazaarLink 152 → 150（$0 :free 入口仍 6）；LLM7.io 80 → 78（免费档仍 6）；Vercel AI Gateway 574 → 572（$0 聊天路由仍 6）；Openference 80 → 77（免费仍 2）",
+          "detailEn": "Hanzo AI 610 to 621 (still 34 marked free:true); Plugsky 42 to 44 (still 2 free); Void AI 99 to 100 (still 53 free); BazaarLink 152 to 150 (still 6 $0 :free entries); LLM7.io 80 to 78 (still 6 free tiers); Vercel AI Gateway 574 to 572 (still 6 $0 chat routes); Openference 80 to 77 (still 2 free).",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "BlockRun / OpenTyphoon / Malibu / Novita AI 实测",
+          "itemEn": "Live checks: BlockRun / OpenTyphoon / Malibu / Novita AI",
+          "detail": "BlockRun 仍 126 个模型、$0 共 9 个、available:true 仍 2 个；OpenTyphoon 今晨首测返回 7 个模型、复测超时，实时列表仍未核实；Malibu 公开目录连接被关闭（昨日 63 条），不据此判定下线；Novita AI 连续 27 天 503，v3 端点 42 个模型，仍不收录",
+          "detailEn": "BlockRun is unchanged at 126 models, 9 at $0, and 2 with available:true. OpenTyphoon’s first check this morning returned 7 models, then a retest timed out, so the live list remains unverified. Malibu’s public catalog connection was closed (63 entries yesterday); we are not marking it offline on that basis. Novita AI has returned 503 for 27 straight days; its v3 endpoint shows 42 models, and it remains unlisted.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "其余渠道无变化",
+          "itemEn": "Other channels unchanged",
+          "detail": "OpenRouter 491（:free 15）；Kilo 482（isFree 14）；xKiro 148（$0 46）；Coarena 8（$0 5）；GrexLabs 304（:free 21）；OVHcloud 33；Kado 1；Dahl 3；Pollinations openai-fast 在列；Berget AI 15；cheapllm.shop 4；Synap 19；Requesty 843（$0 聊天 4）；Gonka Broker 4；Entrim 8；OrcaRouter 220（免费 ID 3）；Vaaya 345（免费 ID 9）；Moark 178；Aion Labs 6；CLōD 81；Munito AI 10；Neuralwatt 26",
+          "detailEn": "OpenRouter 491 (15 :free); Kilo 482 (14 isFree); xKiro 148 (46 at $0); Coarena 8 (5 at $0); GrexLabs 304 (21 :free); OVHcloud 33; Kado 1; Dahl 3; Pollinations openai-fast listed; Berget AI 15; cheapllm.shop 4; Synap 19; Requesty 843 (4 $0 chat models); Gonka Broker 4; Entrim 8; OrcaRouter 220 (3 free IDs); Vaaya 345 (9 free IDs); Moark 178; Aion Labs 6; CLōD 81; Munito AI 10; Neuralwatt 26.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "12-31 今天截止：先领微信小程序、腾讯云 TokenHub、SCNet 与蚂蚁 DTMaaS 邀请奖励，并处理 WorkBuddy DeepSeek V4.1 Flash、Openference Qwen4 和 PiRouter 免费活动；七牛 Conatus 已延期至 1-31，不用抢；硅基流动旧 Key 明天失效，今天换新；Sybil 免费到 1-1 09:00 PT，优先使用。",
+      "actionEn": "Dec 31 is the last day: claim the WeChat Mini Program, Tencent Cloud TokenHub, SCNet, and Ant Digital DTMaaS invite rewards, and use the WorkBuddy DeepSeek V4.1 Flash, Openference Qwen4, and PiRouter offers. Qiniu Conatus was extended to Jan 31, so there is no rush there. Replace SiliconFlow legacy keys today before they expire tomorrow, and prioritize Sybil, which is free through Jan 1, 09:00 PT.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://app.vllm-sr.ai/v1",
+        "https://api.pirouter.ai/v1",
+        "https://std.ai.id/v1",
+        "https://getheli.ru/v1",
+        "https://www.qiniu.com/ai/model/qiniu/conatus-free",
+        "https://docs.siliconflow.cn/docs/release-notes/overview",
+        "https://www.alibabacloud.com/help/zh/model-studio/new-free-quota"
+      ]
+    },
     {
       "date": "2026-12-30",
       "generatedAt": "2026-12-30T10:00:00+08:00",
@@ -1453,23 +1622,23 @@
     },
     {
       "name": "OpenCode Zen",
-      "quota": "9 个免费模型",
+      "quota": "10 个免费模型",
       "terms": "免注册、免 Key、免绑卡（Key 填任意值）",
-      "note": "含 muse-ember-1.1-free（subq-savant-1.4-free 于 12-24 退出）、deepseek-v4.1-flash-free 等；共享池易 429",
+      "note": "新增 crux-alpha-free（12-31）；muse-ember-1.1-free 仍在，含 deepseek-v4.1-flash-free 等；全库 144 个模型；共享池易 429",
       "source": "https://opencode.ai/zen/v1",
-      "quotaEn": "9 free models",
+      "quotaEn": "10 free models",
       "termsEn": "No signup, no key, no card (any key value works)",
-      "noteEn": "Includes muse-ember-1.1-free (subq-savant-1.4-free left on Dec 24), deepseek-v4.1-flash-free, etc.; the shared pool often returns 429"
+      "noteEn": "crux-alpha-free is new on Dec 31; muse-ember-1.1-free remains, along with deepseek-v4.1-flash-free and others; 144 models in the catalog; the shared pool often returns 429"
     },
     {
       "name": "Openference",
       "quota": "2 个 $0 模型",
       "terms": "无套餐账号需账上至少 $1 余额（免费调用不扣费，不足报 402）",
-      "note": "DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）与 Qwen4-35B-A3B-Uncensored-Free（至 2026-12-31）；DeepSeek-V4.1-Flash-1017-Free 于 12-24 提前下线，Inkling-2-Mini 于 12-21 提前下线",
+      "note": "DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）与 Qwen4-35B-A3B-Uncensored-Free（至 2026-12-31，今天最后一天）；全库 77 个模型；DeepSeek-V4.1-Flash-1017-Free 于 12-24 提前下线，Inkling-2-Mini 于 12-21 提前下线",
       "source": "https://api.openference.com/v1",
       "quotaEn": "2 $0 models",
       "termsEn": "Accounts without a plan need at least $1 balance (free calls are not charged; under $1 returns 402)",
-      "noteEn": "DeepSeek-V4.1-Flash-1214-Free (until Jan 31, 2027) and Qwen4-35B-A3B-Uncensored-Free (until Dec 31, 2026); DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24, Inkling-2-Mini on Dec 21"
+      "noteEn": "DeepSeek-V4.1-Flash-1214-Free (until Jan 31, 2027) and Qwen4-35B-A3B-Uncensored-Free (until Dec 31, 2026 — last day today); 77 models in the catalog; DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24, Inkling-2-Mini on Dec 21"
     },
     {
       "name": "xKiro AI",
@@ -1568,8 +1737,8 @@
       "quotaEn": "Free tier $0; 100 requests / 50,000 tokens/day (2 free models)",
       "terms": "免绑卡；30 RPM、1 并发；输入 ≤32K / 输出 ≤2K；新账号（2026-11-02 起）",
       "termsEn": "No card; 30 RPM, 1 concurrent; input ≤32K / output ≤2K; for accounts created since Nov 2, 2026",
-      "note": "OpenAI 兼容 api.plugsky.com/v1；42 个模型、免费模型 plugsky-micro、plugsky-lite；统一 API 中转，禁发敏感内容",
-      "noteEn": "OpenAI-compatible at api.plugsky.com/v1; 42 models, free models plugsky-micro, plugsky-lite; shared API proxy, do not send sensitive content",
+      "note": "OpenAI 兼容 api.plugsky.com/v1；44 个模型、免费模型 plugsky-micro、plugsky-lite；统一 API 中转，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.plugsky.com/v1; 44 models, free models plugsky-micro and plugsky-lite; shared API proxy, do not send sensitive content",
       "source": "https://api.plugsky.com/v1"
     },
     {
@@ -1665,8 +1834,8 @@
     },
     {
       "name": "Sybil",
-      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（71/74 个标 unbilled）",
-      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (71 of 74 marked unbilled)",
+      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（70/73 个标 unbilled）",
+      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (70 of 73 marked unbilled)",
       "terms": "之后须套餐或 credits、无免费档；免费限速官方未公布（第三方称动态限流）；是否免绑卡未核实",
       "termsEn": "Afterwards a plan or credits are required, with no free tier; free limits not published (third parties report dynamic limits); card requirement unverified",
       "note": "OpenAI 兼容 api.hub.sybil.com/v1；试用 deepseek-ai/DeepSeek-V4.1-Flash-1214、zai-org/GLM-5.3-Flash；统一 API 中转，禁发敏感内容",
@@ -1685,12 +1854,12 @@
     },
     {
       "name": "Hanzo AI",
-      "quota": "注册送少量免费额度（数字未公布）；610 个模型中 34 个标 free:true",
-      "quotaEn": "Small free credit on signup (amount not published); 610 models, 34 marked free:true",
+      "quota": "注册送少量免费额度（数字未公布）；621 个模型中 34 个标 free:true",
+      "quotaEn": "Small free credit on signup (amount not published); 621 models, 34 marked free:true",
       "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl 及图像/语音模型",
       "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl plus image/audio models",
-      "note": "12-27 实时列表恢复至 615 个模型、32 个标 free:true（12-25 一度 502 且无 free 模型）；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
-      "noteEn": "The Dec 27 live list is back to 615 models with 32 marked free:true (a Dec 25 check hit 502 with no free models); a third party says the free API was cancelled and moved to metered billing — check the console and do not top up; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
+      "note": "今日实时列表 621 个模型、34 个标 free:true；免费额度仍未核实；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
+      "noteEn": "Today’s live list has 621 models with 34 marked free:true; the free quota is still unverified; a third party says the free API was cancelled and moved to metered billing — check the console and do not top up; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
       "source": "https://api.hanzo.ai/v1"
     },
     {
@@ -1719,8 +1888,8 @@
       "nameEn": "Ant Digital DTMaaS",
       "quota": "Token Plan 新客免费版 1,000 Credits（¥0，限领一次）；24 小时内绑邀请码双方各再得 2,000",
       "quotaEn": "Token Plan new-customer free tier: 1,000 Credits (¥0, once per customer); bind an invite code within 24 hours for 2,000 more for both sides",
-      "terms": "支付宝/手机号登录；⚠️ 须用 Token Plan for Agent 专属 Key（按量付费 Key 不抵扣积分）；邀请奖励本轮至 12-31，邀请积分 30 天有效",
-      "termsEn": "Alipay/phone login; ⚠️ requires a Token Plan for Agent dedicated key (pay-as-you-go keys do not draw on credits); invite round through Dec 31, invite credits valid 30 days",
+      "terms": "支付宝/手机号登录；⚠️ 须用 Token Plan for Agent 专属 Key（按量付费 Key 不抵扣积分）；邀请奖励仅剩今日（12-31），邀请积分 30 天有效",
+      "termsEn": "Alipay/phone login; ⚠️ requires a Token Plan for Agent dedicated key (pay-as-you-go keys do not draw on credits); the invite reward ends today (Dec 31), and invite credits are valid for 30 days",
       "note": "OpenAI 兼容 maas-api.antdigital.com/v1；/v1/models 需 Key、实时列表未核实，模型以控制台为准；统一 API 中转，禁发敏感内容",
       "noteEn": "OpenAI-compatible at maas-api.antdigital.com/v1; /v1/models needs a key and the live list is unverified — model IDs follow the console; shared API proxy, do not send sensitive content",
       "source": "https://maas-api.antdigital.com/v1"
@@ -1782,8 +1951,8 @@
       "quotaEn": "5 free models, no card; 10 RPM / 60 weighted units per day without balance (20 RPM / 120 with balance)",
       "terms": "免费模型共享额度、00:00 UTC 重置；长输入消耗更多加权单位；$0 的 :free 入口 6 个（含 auto:free）",
       "termsEn": "Free models share the allowance, resets 00:00 UTC; long inputs consume more weighted units; 6 $0 :free entries (incl. auto:free)",
-      "note": "OpenAI 兼容 api.bazaarlink.ai/v1；实时 152 个模型，试用 qwen/qwen3.7-flash:free、deepseek/deepseek-flash-free:free、reflection/beam-contributor:free；统一网关，禁发敏感内容",
-      "noteEn": "OpenAI-compatible at api.bazaarlink.ai/v1; 152 models in the live list; try qwen/qwen3.7-flash:free, deepseek/deepseek-flash-free:free and reflection/beam-contributor:free; shared gateway, do not send sensitive content",
+      "note": "OpenAI 兼容 api.bazaarlink.ai/v1；实时 150 个模型，试用 qwen/qwen3.7-flash:free、deepseek/deepseek-flash-free:free、reflection/beam-contributor:free；统一网关，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.bazaarlink.ai/v1; 150 models in the live list; try qwen/qwen3.7-flash:free, deepseek/deepseek-flash-free:free and reflection/beam-contributor:free; shared gateway, do not send sensitive content",
       "source": "https://api.bazaarlink.ai/v1"
     },
     {
@@ -1800,22 +1969,55 @@
       "name": "OpenTyphoon",
       "quota": "Free Tier：文本模型 5 请求/秒、200 请求/分钟（未公布每日上限）",
       "quotaEn": "Free tier: text models at 5 requests/sec and 200 requests/min (no daily cap published)",
-      "terms": "Playground 注册生成免费 Key；⚠️ 今日实时 /v1/models 直连失败、实时列表未核实；泰英双语向、研究展示性质",
-      "termsEn": "Free key from Playground signup; ⚠️ live /v1/models failed to connect today, so the live list is unverified; Thai-English focus, research/demo oriented",
+      "terms": "Playground 注册生成免费 Key；⚠️ 今日实时 /v1/models 首测返回 7 个模型、复测超时，实时列表未核实；泰英双语向、研究展示性质",
+      "termsEn": "Free key from Playground signup; ⚠️ today’s first live /v1/models check returned 7 models, then a retest timed out, so the live list is unverified; Thai-English focus, research/demo oriented",
       "note": "OpenAI 兼容 api.opentyphoon.ai/v1；试用 typhoon-v2.5-30b-a3b-instruct（128K）、typhoon-v2.1-12b-instruct（56K）；禁发敏感内容",
       "noteEn": "OpenAI-compatible at api.opentyphoon.ai/v1; try typhoon-v2.5-30b-a3b-instruct (128K) and typhoon-v2.1-12b-instruct (56K); do not send sensitive content",
       "source": "https://api.opentyphoon.ai/v1"
+    },
+    {
+      "name": "System Duo（vLLM Semantic Router）",
+      "nameEn": "System Duo (vLLM Semantic Router)",
+      "quota": "免费 Key：每 Key 每日 200 万次请求 / 100 亿 Tokens，720 RPM、30M TPM、16 并发",
+      "quotaEn": "Free key: 2M requests and 10B tokens per day per key, 720 RPM, 30M TPM, 16 concurrent requests",
+      "terms": "免注册、免绑卡；一键生成免费 Key（只显示一次）；⚠️ 仅限研究与评估、禁商用，请求会被记录，限额可随时调整",
+      "termsEn": "No signup or card required; generate a free key in one click (shown only once); for research and evaluation only, no commercial use, requests are logged, and limits may change at any time",
+      "note": "OpenAI / Anthropic 双兼容 app.vllm-sr.ai/v1；实时 14 个模型，试用 vllm-sr/auto；统一网关，禁发敏感内容",
+      "noteEn": "OpenAI- and Anthropic-compatible at app.vllm-sr.ai/v1; 14 live models, try vllm-sr/auto; shared gateway, do not send sensitive content",
+      "source": "https://app.vllm-sr.ai/v1"
+    },
+    {
+      "name": "PiRouter",
+      "quota": "新年活动：openai/gpt-6.2-sol-free $0 余额可调；免费 ID 共 3 个",
+      "quotaEn": "New Year promo: openai/gpt-6.2-sol-free is callable with a $0 balance; 3 free IDs listed",
+      "terms": "免绑卡、需登录；活动 12-29 至 12-31（今日最后一天、时区未公布）；openai/gpt-6.3-astra-free 仅 Tier 2+（累计付费 $50）",
+      "termsEn": "No card required; login required; promo runs Dec 29–31 (last day today; time zone not published); openai/gpt-6.3-astra-free is Tier 2+ only (requires $50 cumulative spend)",
+      "note": "OpenAI 兼容 api.pirouter.ai/v1；实测 63 个模型、免费 ID 3 个；免费限速未公布；第三方路由，模型真实性自测；禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.pirouter.ai/v1; 63 models and 3 free IDs observed; free rate limits not published; third-party router, verify models yourself; do not send sensitive content",
+      "source": "https://api.pirouter.ai/v1"
+    },
+    {
+      "name": "SuperToken",
+      "quota": "免费档全站共享每日 2 亿 Tokens（00:00 UTC 重置）",
+      "quotaEn": "Free tier shares 200M tokens per day site-wide (resets 00:00 UTC)",
+      "terms": "免绑卡；须注册建个人 Key（共享公开 Key 已退役）；共享额度可能日内耗尽报 429",
+      "termsEn": "No card required; register and create a personal key (the shared public key is retired); the shared allowance may run out during the day and return 429",
+      "note": "OpenAI / Anthropic 双兼容 std.ai.id/v1；试用 supertoken/deepseek-v4.1-flash、supertoken/GLM-5.3-Flash；/v1/models 需 Key、实时列表未核实；统一网关，禁发敏感内容",
+      "noteEn": "OpenAI- and Anthropic-compatible at std.ai.id/v1; try supertoken/deepseek-v4.1-flash and supertoken/GLM-5.3-Flash; /v1/models requires a key and the live list is unverified; shared gateway, do not send sensitive content",
+      "source": "https://std.ai.id/v1"
+    },
+    {
+      "name": "Heli",
+      "quota": ":free 模型 13 个；10 RPM / 100 次/天",
+      "quotaEn": "13 :free models; 10 RPM / 100 requests per day",
+      "terms": "邮箱验证；$0 余额可调、免绑卡；免费模型可无通知转付费",
+      "termsEn": "Email verification required; callable with a $0 balance, no card required; free models may switch to paid without notice",
+      "note": "OpenAI 兼容 getheli.ru/v1；⚠️ 今日官网与 /v1/models 直连超时、实时列表未核实；俄语站；禁发敏感内容",
+      "noteEn": "OpenAI-compatible at getheli.ru/v1; the website and /v1/models timed out today, so the live list is unverified; Russian-language site; do not send sensitive content",
+      "source": "https://getheli.ru/v1"
     }
   ],
   "deadlines": [
-    {
-      "date": "2026-12-31",
-      "item": "七牛云 Conatus 活动结束",
-      "note": "实名后每日 1 亿 tokens（单笔充值 >¥100 后升至每日 10 亿）",
-      "source": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
-      "itemEn": "Qiniu Conatus campaign ends",
-      "noteEn": "1B tokens/day after real-name verification (10B/day after a single >¥100 top-up)"
-    },
     {
       "date": "2026-12-31",
       "item": "微信 AI 小程序成长计划截止",
@@ -1857,22 +2059,6 @@
       "source": "https://github.com/289847729/free-ai-tokens"
     },
     {
-      "date": "2027-01-01",
-      "item": "Sybil 全模型免费结束",
-      "itemEn": "Sybil: all-model free period ends",
-      "note": "至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；之后须套餐或 credits、无免费档",
-      "noteEn": "Through Jan 1, 2027, 09:00 PT; afterwards a plan or credits are required and there is no free tier",
-      "source": "https://api.hub.sybil.com/v1"
-    },
-    {
-      "date": "2027-01-31",
-      "item": "WorkBuddy 国际版 Hy4.1 Flash 限免结束",
-      "itemEn": "WorkBuddy international: Hy4.1 Flash free period ends",
-      "note": "以客户端模型旁扣费显示为准",
-      "noteEn": "Check the billing display next to the model in the client",
-      "source": "https://github.com/289847729/free-ai-tokens"
-    },
-    {
       "date": "2026-12-31",
       "item": "Kimi K2 系列计划退役（kimi-k2.6 / kimi-k2.7-code）",
       "itemEn": "Kimi K2 series scheduled to retire (kimi-k2.6 / kimi-k2.7-code)",
@@ -1889,11 +2075,51 @@
       "source": "https://maas-api.antdigital.com/v1"
     },
     {
+      "date": "2026-12-31",
+      "item": "PiRouter 新年活动免费模型到期（gpt-6.2-sol-free）",
+      "itemEn": "PiRouter New Year promo free models end (gpt-6.2-sol-free)",
+      "note": "12-29 至 12-31，今日最后一天、时区未公布；gpt-6.3-astra-free 仅 Tier 2+（累计付费 $50 解锁）",
+      "noteEn": "Dec 29–31, last day today; time zone not published; gpt-6.3-astra-free is Tier 2+ only ($50 cumulative spend)",
+      "source": "https://api.pirouter.ai/v1"
+    },
+    {
+      "date": "2026-12-31",
+      "item": "华为码道每日签到截止（今日最后一天）",
+      "itemEn": "Huawei Coder daily check-in ends (last day today)",
+      "note": "签到奖励与规则以官方活动页为准",
+      "noteEn": "See the official campaign page for check-in rewards and rules",
+      "source": "https://github.com/289847729/free-ai-tokens"
+    },
+    {
+      "date": "2027-01-01",
+      "item": "Sybil 全模型免费结束",
+      "itemEn": "Sybil: all-model free period ends",
+      "note": "至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；之后须套餐或 credits、无免费档",
+      "noteEn": "Through Jan 1, 2027, 09:00 PT; afterwards a plan or credits are required and there is no free tier",
+      "source": "https://api.hub.sybil.com/v1"
+    },
+    {
       "date": "2027-01-01",
       "item": "硅基流动 SiliconFlow 中国站旧 API Key 统一失效",
       "itemEn": "SiliconFlow China: legacy API keys invalidated",
       "note": "2026-12-09 20:00 前创建的旧版 Key 统一失效（仅 siliconflow.cn）；尽快新建替换",
       "noteEn": "Keys created before Dec 9, 2026, 20:00 are invalidated (siliconflow.cn only); create a replacement now",
+      "source": "https://github.com/289847729/free-ai-tokens"
+    },
+    {
+      "date": "2027-01-31",
+      "item": "七牛云 Conatus 活动结束（已延期）",
+      "note": "已由 12-31 延期至 2027-01-31 23:59；实名后每日 1 亿 Tokens（单笔充值 >¥100 后升至每日 10 亿）",
+      "source": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
+      "itemEn": "Qiniu Conatus campaign ends (extended)",
+      "noteEn": "Extended from Dec 31 to Jan 31, 2027, 23:59; verified users get 1B tokens/day (10B/day after a single top-up over ¥100)"
+    },
+    {
+      "date": "2027-01-31",
+      "item": "WorkBuddy 国际版 Hy4.1 Flash 限免结束",
+      "itemEn": "WorkBuddy international: Hy4.1 Flash free period ends",
+      "note": "以客户端模型旁扣费显示为准",
+      "noteEn": "Check the billing display next to the model in the client",
       "source": "https://github.com/289847729/free-ai-tokens"
     }
   ]
