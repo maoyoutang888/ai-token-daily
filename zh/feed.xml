@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天 09:00 自动巡查 AI Token 免费额度、限时优惠、降价与下线。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:20:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token 优惠日报 · 2027-01-01</title>
+      <link>https://dailytokenshow.com/zh/reports/2027-01-01/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/zh/reports/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:20:00 GMT</pubDate>
+      <description>今天先换掉硅基流动旧 Key；Sybil 免费到明晨北京时间 01:00，之后无免费档，优先用完；WorkBuddy 国内版三款 Flash 限免至 1-14/1-31，可顺手用；新渠道 NexRoute 永久免费档每日 10 万 Tokens 适合轻量测试，NoTrack 只有 $0.50/7 天。 (到 2 · 新增 3 · 缩水 8)</description>
+    </item>
     <item>
       <title>AI Token 优惠日报 · 2026-12-31</title>
       <link>https://dailytokenshow.com/zh/reports/2026-12-31/</link>
