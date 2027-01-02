@@ -1,7 +1,150 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:20:00+08:00",
+  "updatedAt": "2027-01-02T09:30:00+08:00",
   "episodes": [
+    {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T09:30:00+08:00",
+      "expiring": [
+        {
+          "item": "Sybil 全模型免费已结束（已过期）",
+          "itemEn": "Sybil all-model free period has ended (expired)",
+          "deadline": "2027-01-01",
+          "note": "免费期至 2027-01-01 09:00 PT（北京时间 01-02 01:00）已过，之后须套餐或 credits、无免费档；今日列表仍 74 个、71 个标 unbilled，勿据标记判定免费，以账号计费页为准",
+          "noteEn": "The free period through Jan 1, 2027, 09:00 PT (Jan 2, 01:00 Beijing time) has ended; a plan or credits are now required and there is no free tier. Today the list still shows 74 models with 71 marked unbilled — do not treat that as free access; check the billing page in your account.",
+          "source": "https://api.hub.sybil.com/v1"
+        },
+        {
+          "item": "硅基流动中国站旧 API Key 已失效（已过期）",
+          "itemEn": "SiliconFlow China legacy API keys have expired",
+          "deadline": "2027-01-01",
+          "note": "2026-12-09 20:00 前创建的旧版 Key 已于 01-01 统一失效清理（仅 siliconflow.cn）；未替换的请新建 Key 并更新配置",
+          "noteEn": "Legacy keys created before Dec 9, 2026, 20:00 stopped working and were cleaned up on Jan 1 (siliconflow.cn only); if you have not switched, create a new key and update your configs.",
+          "source": "https://docs.siliconflow.cn/docs/release-notes/overview"
+        },
+        {
+          "item": "OpenCSG 黑客松报名窗口（Token 券）",
+          "itemEn": "OpenCSG hackathon signup window (Token voucher)",
+          "deadline": "2027-01-08",
+          "note": "报名截止 2027-01-08 18:00；第三方引官方 Q&A 称报名券 ¥20、有效 3 个月，官方固定数额未直读、以账号发放页为准；须注册 + 实名",
+          "noteEn": "Signup closes Jan 8, 2027, 18:00; third parties citing official Q&A say the signup voucher is ¥20 and valid for 3 months — the fixed amount was not read directly from the vendor, so check the issuance page in your account; registration and identity verification required.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "newDeals": [
+        {
+          "name": "WowRouter",
+          "quota": ":free 模型永久免费；官方称 1,000 请求/分钟/Key、无每日上限（另有账号/IP 公平使用上限）",
+          "quotaEn": ":free models are permanently free; the vendor claims 1,000 requests/min per key with no daily cap (account/IP fair-use limits also apply)",
+          "validity": "永久免费；免费路由会轮换，以实时列表为准",
+          "validityEn": "Permanently free; free routes rotate — check the live list",
+          "gate": "免绑卡、零余额可调",
+          "gateEn": "No card; callable with a zero balance",
+          "note": "OpenAI 兼容 https://api.wowrouter.org/v1；实时 1,612 个模型、:free 70 个且 $0 计价，含 deepseek/deepseek-v4.1-flash:free、z-ai/glm-5.3-flash:free、moonshotai/kimi-k3.1-pro:free；统一网关，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.wowrouter.org/v1; 1,612 live models with 70 :free models priced at $0, including deepseek/deepseek-v4.1-flash:free, z-ai/glm-5.3-flash:free, and moonshotai/kimi-k3.1-pro:free; shared gateway, do not send sensitive content",
+          "source": "https://api.wowrouter.org/v1"
+        },
+        {
+          "name": "Arka（BuildItOmi）",
+          "nameEn": "Arka (BuildItOmi)",
+          "quota": "每账号一次性 10,000,000 免费 Tokens（输入+输出合计、不重置）",
+          "quotaEn": "One-time 10,000,000 free tokens per account (input + output combined, no reset)",
+          "validity": "官方称不过期；用完后按 $0.10/$0.40 每百万 Tokens 计费，无长期免费层",
+          "validityEn": "The vendor says it does not expire; after it runs out, $0.10/$0.40 per million tokens, with no permanent free tier",
+          "gate": "免绑卡",
+          "gateEn": "No card required",
+          "note": "OpenAI 兼容 https://api.builditomi.com/v1（另支持 Anthropic 格式）；实时 2 个模型，试用 arka-1.3-max（262K 上下文、单次输出上限 65,536）；新厂商、模型无独立基准，重要任务先小批量验证",
+          "noteEn": "OpenAI-compatible at https://api.builditomi.com/v1 (also supports Anthropic format); 2 live models, try arka-1.3-max (262K context, max 65,536 output tokens); new vendor with no independent benchmarks for its models — validate on small batches before important work",
+          "source": "https://api.builditomi.com/v1"
+        },
+        {
+          "name": "Hackrouter",
+          "quota": "新账号一次性免费额度：官方正文/FAQ 写 $1.00/邮箱，同页定价卡写 $0.03（口径冲突）",
+          "quotaEn": "One-time free credit for new accounts: official text/FAQ says $1.00 per email while the pricing card on the same page says $0.03 (conflicting claims)",
+          "validity": "以注册到账为准；之后预付按量、无长期免费层",
+          "validityEn": "Subject to the credit received at signup; prepaid metered billing afterwards, with no permanent free tier",
+          "gate": "⚠️ 官方称不在中国大陆提供服务；免绑卡（以注册页为准）",
+          "gateEn": "⚠️ The vendor says it does not serve mainland China; card requirement unverified (check the signup page)",
+          "note": "OpenAI 兼容 https://api.hackrouter.ai/v1（另支持 Anthropic）；实时 7 个模型，试用 deepseek-v4.1-flash、glm-5.3-flash；统一网关，禁发敏感内容",
+          "noteEn": "OpenAI-compatible at https://api.hackrouter.ai/v1 (also supports Anthropic); 7 live models, try deepseek-v4.1-flash and glm-5.3-flash; shared gateway, do not send sensitive content",
+          "source": "https://api.hackrouter.ai/v1"
+        },
+        {
+          "name": "OpenCSG（开放传神）",
+          "nameEn": "OpenCSG",
+          "quota": "Token 券：黑客松报名券第三方引官方 Q&A 称 ¥20、有效 3 个月；官方固定券额未直读",
+          "quotaEn": "Token voucher: third parties citing official Q&A say a hackathon signup voucher is worth ¥20 and valid for 3 months; the fixed amount was not read directly from the vendor",
+          "validity": "黑客松报名截止 2027-01-08 18:00；券有效 3 个月（待核实）",
+          "validityEn": "Hackathon signup closes Jan 8, 2027, 18:00; voucher valid for 3 months (unverified)",
+          "gate": "须注册 + 实名；官方固定券额未直读、以账号发放页到账为准；网传注册实名送 ¥30 经复核为校园行体验券、并非注册送",
+          "gateEn": "Registration and identity verification required; the fixed voucher amount was not read directly from the vendor — check the credit shown in the account; the rumored ¥30 for registering and verifying was checked and found to be a campus-tour trial voucher, not a signup gift",
+          "note": "OpenAI 兼容 https://opencsg.com/aigateway/v1；实时 21 个模型，试用 deepseek-v4.1-flash-1214、glm-5.3-flash",
+          "noteEn": "OpenAI-compatible at https://opencsg.com/aigateway/v1; 21 live models, try deepseek-v4.1-flash-1214 and glm-5.3-flash",
+          "source": "https://opencsg.com/aigateway/v1"
+        }
+      ],
+      "shrink": [
+        {
+          "item": "Openference 免费池 1 → 2，Qwen4 回归",
+          "itemEn": "Openference free pool returns from 1 to 2 as Qwen4 comes back",
+          "detail": "Qwen4-35B-A3B-Uncensored-Free 今日回归实时列表，free_until 延至 2027-01-31，与 DeepSeek-V4.1-Flash-1214-Free 同期；全库 71 → 72 个模型",
+          "detailEn": "Qwen4-35B-A3B-Uncensored-Free returned to the live list today with its free_until date extended to Jan 31, 2027, the same window as DeepSeek-V4.1-Flash-1214-Free; the catalog went from 71 to 72 models.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "OpenRouter / Kilo 免费入口回升",
+          "itemEn": "OpenRouter and Kilo free entries recover",
+          "detail": "OpenRouter 489 → 490 个模型，免费入口 14 → 15 个（openrouter/free 自动路由回归）；Kilo Gateway 482 → 484 个，isFree 14 → 15 个",
+          "detailEn": "OpenRouter went from 489 to 490 models and its free entries from 14 to 15 (the openrouter/free auto router returned); Kilo Gateway went from 482 to 484 models with isFree entries from 14 to 15.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "BlockRun 可用 $0 模型 4 → 2",
+          "itemEn": "BlockRun available $0 models fall from 4 to 2",
+          "detail": "仍 126 个模型、$0 共 9 个；available:true 回落至 poolside/laguna-xs-2.1、thinkingmachines/inkling-2-small；以调用时实测为准",
+          "detailEn": "Still 126 models with 9 at $0; available:true fell back to poolside/laguna-xs-2.1 and thinkingmachines/inkling-2-small; verify at call time.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Malibu 目录 87 → 64，免费 ID 6 → 3",
+          "itemEn": "Malibu catalog falls from 87 to 64 and free IDs from 6 to 3",
+          "detail": "今日 /v1/models 为 64 个模型；免费 ID 剩 deepseek-v4.1-flash-1214-free、deepseek-v4.1-flash-1214-uncensored-free、gpt-6-luna-free；glm-5.3-flash-free 今日不在列",
+          "detailEn": "Today /v1/models shows 64 models; the remaining free IDs are deepseek-v4.1-flash-1214-free, deepseek-v4.1-flash-1214-uncensored-free, and gpt-6-luna-free; glm-5.3-flash-free is not listed today.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "Hanzo / Vaaya / Vercel 模型数变化",
+          "itemEn": "Model counts move at Hanzo / Vaaya / Vercel",
+          "detail": "Hanzo AI 617 → 618（free:true 仍 34）；Vaaya 345 → 343（免费 ID 仍 9 个）；Vercel AI Gateway 571 → 572",
+          "detailEn": "Hanzo AI 617 to 618 (still 34 marked free:true); Vaaya 345 to 343 (still 9 free IDs); Vercel AI Gateway 571 to 572.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "PiRouter 活动已结束，列表仍列 3 个免费 ID",
+          "itemEn": "PiRouter promo has ended while 3 free IDs remain listed",
+          "detail": "今日实时列表仍为 63 个模型、免费 ID 仍列 3 个，但活动期外 $0 余额能否调用官方未公布，勿据列表仍在判定免费可用",
+          "detailEn": "Today’s live list still shows 63 models with 3 free IDs, but the vendor has not said whether a $0 balance can call them after the promo; do not treat their presence as free access.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        },
+        {
+          "item": "其余渠道无变化",
+          "itemEn": "Other channels unchanged",
+          "detail": "OpenCode Zen 144（免费 10，muse-ember-1.1-free、crux-alpha-free 仍在）；xKiro 148；Coarena 8；GrexLabs 304（:free 21）；Void 100；Kado 1；Dahl 3；Berget AI 15；cheapllm.shop 4；Synap 19；Requesty 843；Gonka Broker 4；Entrim 8；OrcaRouter 220（免费 ID 3）；Aion Labs 6；CLōD 81；Neuralwatt 26；BazaarLink 150；System Duo 14；NexRoute 27；OpenTyphoon 7；Moark 183；Plugsky 46；LLM7.io 77；Heli 与 NoTrack 今日 /v1/models 仍返回 401、实时列表未核实",
+          "detailEn": "OpenCode Zen 144 (10 free; muse-ember-1.1-free and crux-alpha-free remain); xKiro 148; Coarena 8; GrexLabs 304 (21 :free); Void 100; Kado 1; Dahl 3; Berget AI 15; cheapllm.shop 4; Synap 19; Requesty 843; Gonka Broker 4; Entrim 8; OrcaRouter 220 (3 free IDs); Aion Labs 6; CLōD 81; Neuralwatt 26; BazaarLink 150; System Duo 14; NexRoute 27; OpenTyphoon 7; Moark 183; Plugsky 46; LLM7.io 77; Heli and NoTrack still returned 401 from /v1/models today, so their live lists are unverified.",
+          "source": "https://github.com/289847729/free-ai-tokens"
+        }
+      ],
+      "action": "Sybil 免费档已结束，别再按旧列表当免费；今天先试 WowRouter：:free 70 个、免绑卡、官方称 1,000 请求/分钟且无每日上限，适合做主力备选；Arka 一次性 1,000 万 Tokens 不过期但无长期免费层；OpenCSG 报名券 1-8 18:00 截止且需实名。",
+      "actionEn": "Sybil’s free period has ended, so do not treat its old list as free. Try WowRouter first today: 70 :free models, no card, and the vendor claims 1,000 requests/min with no daily cap — a good candidate for a primary backup. Arka offers a one-time 10M tokens that does not expire but has no permanent free tier; the OpenCSG signup voucher closes Jan 8 at 18:00 and requires identity verification.",
+      "sources": [
+        "https://github.com/289847729/free-ai-tokens",
+        "https://api.wowrouter.org/v1",
+        "https://api.builditomi.com/v1",
+        "https://api.hackrouter.ai/v1",
+        "https://opencsg.com/aigateway/v1",
+        "https://docs.siliconflow.cn/docs/release-notes/overview"
+      ]
+    },
     {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T09:20:00+08:00",
@@ -1729,23 +1872,23 @@
   "active": [
     {
       "name": "OpenRouter :free",
-      "quota": "14 个免费模型",
+      "quota": "15 个免费模型",
       "terms": "未充值每天 50 次请求（累计充值 ≥10 credits 后 1,000 次/天）；20 RPM",
-      "note": "01-01：openrouter/free 自动路由退出实时列表，:free 15 → 14（其余名单无变化）；全库 491 → 489；含 prime-intellect/intellect-4:free、z-ai/glm-5.3:free 等",
+      "note": "01-02：openrouter/free 自动路由回归实时列表，:free 14 → 15（其余名单无变化）；全库 489 → 490",
       "source": "https://openrouter.ai/models?max_price=0",
-      "quotaEn": "14 free models",
+      "quotaEn": "15 free models",
       "termsEn": "50 requests/day with no top-up (1,000/day after ≥10 credits purchased); 20 RPM",
-      "noteEn": "Jan 1: the openrouter/free auto router left the live list, reducing :free from 15 to 14 (the rest are unchanged); the catalog went from 491 to 489 models; includes prime-intellect/intellect-4:free, z-ai/glm-5.3:free and more"
+      "noteEn": "Jan 2: the openrouter/free auto router returned to the live list, taking :free from 14 to 15 (the rest are unchanged); the catalog went from 489 to 490 models"
     },
     {
       "name": "Kilo Gateway",
-      "quota": "14 个免费入口",
+      "quota": "15 个免费入口",
       "terms": "匿名免注册、免 Key，每 IP 200 次/小时",
-      "note": "12-29 免费入口 15 → 14；含 reflection/beam-contributor、stealth/glyph-cluster 等；全库 482",
+      "note": "01-02 免费入口 14 → 15；含 reflection/beam-contributor、stealth/glyph-cluster 等；全库 482 → 484",
       "source": "https://api.kilo.ai/api/gateway",
-      "quotaEn": "14 free entry points",
+      "quotaEn": "15 free entry points",
       "termsEn": "Anonymous — no signup, no key; 200 requests/hour per IP",
-      "noteEn": "Dec 29: free entries 15 → 14; includes reflection/beam-contributor, stealth/glyph-cluster and more; catalog 482"
+      "noteEn": "Jan 2: free entries went from 14 to 15; includes reflection/beam-contributor, stealth/glyph-cluster and more; catalog grew from 482 to 484"
     },
     {
       "name": "OpenCode Zen",
@@ -1759,13 +1902,13 @@
     },
     {
       "name": "Openference",
-      "quota": "1 个 $0 模型",
+      "quota": "2 个 $0 模型",
       "terms": "无套餐账号需账上至少 $1 余额（免费调用不扣费，不足报 402）",
-      "note": "仅剩 DeepSeek-V4.1-Flash-1214-Free（至 2027-01-31）；Qwen4-35B-A3B-Uncensored-Free 已于 2026-12-31 到期退出（01-01 复测全库 71 个）；DeepSeek-V4.1-Flash-1017-Free 于 12-24 提前下线，Inkling-2-Mini 于 12-21 提前下线",
+      "note": "DeepSeek-V4.1-Flash-1214-Free 与 Qwen4-35B-A3B-Uncensored-Free 均免费至 2027-01-31（Qwen 曾于 12-31 到期退出，01-02 回归且 free_until 延期）；全库 72 个；DeepSeek-V4.1-Flash-1017-Free 于 12-24 提前下线，Inkling-2-Mini 于 12-21 提前下线",
       "source": "https://api.openference.com/v1",
-      "quotaEn": "1 $0 model",
+      "quotaEn": "2 $0 models",
       "termsEn": "Accounts without a plan need at least $1 balance (free calls are not charged; under $1 returns 402)",
-      "noteEn": "Only DeepSeek-V4.1-Flash-1214-Free remains (through Jan 31, 2027); Qwen4-35B-A3B-Uncensored-Free left on Dec 31, 2026 when its free window ended (the Jan 1 catalog has 71 models); DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24, Inkling-2-Mini on Dec 21"
+      "noteEn": "DeepSeek-V4.1-Flash-1214-Free and Qwen4-35B-A3B-Uncensored-Free are both free through Jan 31, 2027 (Qwen left on Dec 31, then returned on Jan 2 with its free_until date extended); the catalog has 72 models; DeepSeek-V4.1-Flash-1017-Free was pulled early on Dec 24, Inkling-2-Mini on Dec 21"
     },
     {
       "name": "xKiro AI",
@@ -1791,21 +1934,21 @@
       "name": "Vaaya",
       "quota": "每日 200,000 Tokens",
       "terms": "30 RPM；免绑卡",
-      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 9 个（含 openrouter/free、音频/嵌入）；12-29 复测 345 个模型",
+      "note": "需绑定注册满 90 天的 GitHub 账号；免费模型不在中国大陆提供；免费 ID 9 个（含 openrouter/free、音频/嵌入）；01-02 复测 343 个模型",
       "source": "https://vaaya.ai/api/llm/v1",
       "quotaEn": "200,000 tokens/day",
       "termsEn": "30 RPM; no card required",
-      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 9 free IDs (incl. openrouter/free plus audio/embedding models); Dec 29 check: 345 models"
+      "noteEn": "Requires a GitHub account at least 90 days old; free models are not available in mainland China; 9 free IDs (incl. openrouter/free plus audio/embedding models); Jan 2 check: 343 models"
     },
     {
       "name": "Malibu",
       "quota": "每日 1,000,000 免费 Tokens",
       "terms": "GitHub / 即时邮箱账号；免绑卡、无 KYC；UTC 午夜重置",
-      "note": "公开目录恢复至 87 条（昨日不可达），免费 ID 6 个（含 deepseek-v4.1-flash-1214-free、glm-5.3-flash-free）；社区 Apple Silicon 节点，运营者可能看到提示词；空钱包账号免费额度为 0",
+      "note": "公开目录 64 条（昨日 87），免费 ID 3 个：deepseek-v4.1-flash-1214-free、deepseek-v4.1-flash-1214-uncensored-free、gpt-6-luna-free；glm-5.3-flash-free 今日不在列；社区 Apple Silicon 节点，运营者可能看到提示词；空钱包账号免费额度为 0",
       "source": "https://api.malibu.tech/v1",
       "quotaEn": "1,000,000 free tokens/day",
       "termsEn": "GitHub or disposable-email account; no card, no KYC; resets at UTC midnight",
-      "noteEn": "The public catalog is back with 87 entries (unreachable yesterday) and 6 free IDs, including deepseek-v4.1-flash-1214-free and glm-5.3-flash-free; runs on community Apple Silicon nodes — operators may see prompts; free quota is 0 for empty-wallet accounts"
+      "noteEn": "The public catalog has 64 entries (87 yesterday) and 3 free IDs: deepseek-v4.1-flash-1214-free, deepseek-v4.1-flash-1214-uncensored-free, and gpt-6-luna-free; glm-5.3-flash-free is not listed today; runs on community Apple Silicon nodes — operators may see prompts; free quota is 0 for empty-wallet accounts"
     },
     {
       "name": "LLM7.io",
@@ -1820,13 +1963,13 @@
     },
     {
       "name": "BlockRun",
-      "quota": "9 个 $0 模型，4 个标 available:true",
+      "quota": "9 个 $0 模型，2 个标 available:true",
       "terms": "免注册、免 Key、免绑卡；请求体 ≤128KB",
-      "note": "可用：nvidia/nemotron-3-super-120b、nvidia/nemotron-3-ultra-550b、poolside/laguna-xs-2.1、thinkingmachines/inkling-2-small；仍 126 个模型、$0 共 9 个；available 2 → 4，以调用时实测为准",
+      "note": "可用：poolside/laguna-xs-2.1、thinkingmachines/inkling-2-small；仍 126 个模型、$0 共 9 个；available 4 → 2，以调用时实测为准",
       "source": "https://blockrun.ai/api/v1",
-      "quotaEn": "9 $0 models, 4 marked available:true",
+      "quotaEn": "9 $0 models, 2 marked available:true",
       "termsEn": "No signup, no key, no card; request body ≤128KB",
-      "noteEn": "Available: nvidia/nemotron-3-super-120b, nvidia/nemotron-3-ultra-550b, poolside/laguna-xs-2.1, and thinkingmachines/inkling-2-small; still 126 models and 9 at $0; available rose from 2 to 4 — verify at call time"
+      "noteEn": "Available: poolside/laguna-xs-2.1 and thinkingmachines/inkling-2-small; still 126 models and 9 at $0; available fell from 4 to 2 — verify at call time"
     },
     {
       "name": "GrexLabs",
@@ -1960,16 +2103,6 @@
       "source": "https://api.experientiallabs.ai/v1"
     },
     {
-      "name": "Sybil",
-      "quota": "全部开放模型免费至 2027-01-01 09:00 PT（71/74 个标 unbilled）",
-      "quotaEn": "All open models free through Jan 1, 2027, 09:00 PT (71 of 74 marked unbilled)",
-      "terms": "之后须套餐或 credits、无免费档；免费限速官方未公布（第三方称动态限流）；是否免绑卡未核实",
-      "termsEn": "Afterwards a plan or credits are required, with no free tier; free limits not published (third parties report dynamic limits); card requirement unverified",
-      "note": "OpenAI 兼容 api.hub.sybil.com/v1；试用 deepseek-ai/DeepSeek-V4.1-Flash-1214、zai-org/GLM-5.3-Flash；统一 API 中转，禁发敏感内容",
-      "noteEn": "OpenAI-compatible at api.hub.sybil.com/v1; try deepseek-ai/DeepSeek-V4.1-Flash-1214 and zai-org/GLM-5.3-Flash; shared API proxy, do not send sensitive content",
-      "source": "https://api.hub.sybil.com/v1"
-    },
-    {
       "name": "Gonka Broker",
       "quota": "每月至少 100 万 Tokens 免费档（每月 1 日刷新、未用过期）",
       "quotaEn": "At least 1M free tokens per month (resets on the 1st; unused tokens expire)",
@@ -1981,12 +2114,12 @@
     },
     {
       "name": "Hanzo AI",
-      "quota": "注册送少量免费额度（数字未公布）；617 个模型中 34 个标 free:true",
-      "quotaEn": "Small free credit on signup (amount not published); 617 models, 34 marked free:true",
+      "quota": "注册送少量免费额度（数字未公布）；618 个模型中 34 个标 free:true",
+      "quotaEn": "Small free credit on signup (amount not published); 618 models, 34 marked free:true",
       "terms": "需注册；免费额度未核实；实时列表含 hanzo/zen、zen-coder、zen-vl 及图像/语音模型",
       "termsEn": "Signup required; free quota unverified; live list includes hanzo/zen, zen-coder, zen-vl plus image/audio models",
-      "note": "今日实时列表 617 个模型、34 个标 free:true；免费额度仍未核实；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
-      "noteEn": "Today’s live list has 617 models with 34 marked free:true; the free quota is still unverified; a third party says the free API was cancelled and moved to metered billing — check the console and do not top up; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
+      "note": "今日实时列表 618 个模型、34 个标 free:true；免费额度仍未核实；第三方称免费 API 已取消、转按量，以控制台到账为准、勿充值；OpenAI 兼容 api.hanzo.ai/v1；统一 API 中转，禁发敏感内容",
+      "noteEn": "Today’s live list has 618 models with 34 marked free:true; the free quota is still unverified; a third party says the free API was cancelled and moved to metered billing — check the console and do not top up; OpenAI-compatible at api.hanzo.ai/v1; shared API proxy, do not send sensitive content",
       "source": "https://api.hanzo.ai/v1"
     },
     {
@@ -2152,23 +2285,57 @@
       "note": "OpenAI 兼容 api.notrack.ai/v1；单模型 notrack-uncensored（100K 上下文）；⚠️ /v1/models 需 Key（今日实测 401）、实时列表未核实；额度仅够接通测试；禁发敏感内容",
       "noteEn": "OpenAI-compatible at api.notrack.ai/v1; single model notrack-uncensored (100K context); ⚠️ /v1/models requires a key (returned 401 today) and the live list is unverified; the credit is only enough for a connectivity test; do not send sensitive content",
       "source": "https://api.notrack.ai/v1"
+    },
+    {
+      "name": "WowRouter",
+      "quota": ":free 模型永久免费；官方称 1,000 请求/分钟/Key、无每日上限（另有账号/IP 公平使用上限）",
+      "quotaEn": ":free models are permanently free; the vendor claims 1,000 requests/min per key with no daily cap (account/IP fair-use limits also apply)",
+      "terms": "免绑卡、零余额可调；免费路由会轮换，以实时列表为准",
+      "termsEn": "No card; callable with a zero balance; free routes rotate — check the live list",
+      "note": "OpenAI 兼容 api.wowrouter.org/v1；实时 1,612 个模型、:free 70 个且 $0 计价，含 deepseek/deepseek-v4.1-flash:free、z-ai/glm-5.3-flash:free、moonshotai/kimi-k3.1-pro:free；统一网关，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.wowrouter.org/v1; 1,612 live models with 70 :free models priced at $0, including deepseek/deepseek-v4.1-flash:free, z-ai/glm-5.3-flash:free, and moonshotai/kimi-k3.1-pro:free; shared gateway, do not send sensitive content",
+      "source": "https://api.wowrouter.org/v1"
+    },
+    {
+      "name": "Arka（BuildItOmi）",
+      "nameEn": "Arka (BuildItOmi)",
+      "quota": "每账号一次性 10,000,000 免费 Tokens（输入+输出合计、不重置）",
+      "quotaEn": "One-time 10,000,000 free tokens per account (input + output combined, no reset)",
+      "terms": "免绑卡；官方称不过期；用完后按 $0.10/$0.40 每百万 Tokens 计费，无长期免费层",
+      "termsEn": "No card; the vendor says it does not expire; after it runs out, $0.10/$0.40 per million tokens, with no permanent free tier",
+      "note": "OpenAI 兼容 api.builditomi.com/v1（另支持 Anthropic 格式）；实时 2 个模型，试用 arka-1.3-max（262K 上下文、单次输出上限 65,536）；新厂商、模型无独立基准，重要任务先小批量验证",
+      "noteEn": "OpenAI-compatible at api.builditomi.com/v1 (also supports Anthropic format); 2 live models, try arka-1.3-max (262K context, max 65,536 output tokens); new vendor with no independent benchmarks for its models — validate on small batches before important work",
+      "source": "https://api.builditomi.com/v1"
+    },
+    {
+      "name": "Hackrouter",
+      "quota": "新账号一次性免费额度：官方正文/FAQ 写 $1.00/邮箱，同页定价卡写 $0.03（口径冲突）",
+      "quotaEn": "One-time free credit for new accounts: official text/FAQ says $1.00 per email while the pricing card on the same page says $0.03 (conflicting claims)",
+      "terms": "⚠️ 官方称不在中国大陆提供服务；免绑卡（以注册页为准）；以注册到账为准，之后预付按量、无长期免费层",
+      "termsEn": "⚠️ The vendor says it does not serve mainland China; card requirement unverified (check the signup page); subject to the credit received at signup; prepaid metered billing afterwards, with no permanent free tier",
+      "note": "OpenAI 兼容 api.hackrouter.ai/v1（另支持 Anthropic）；实时 7 个模型，试用 deepseek-v4.1-flash、glm-5.3-flash；统一网关，禁发敏感内容",
+      "noteEn": "OpenAI-compatible at api.hackrouter.ai/v1 (also supports Anthropic); 7 live models, try deepseek-v4.1-flash and glm-5.3-flash; shared gateway, do not send sensitive content",
+      "source": "https://api.hackrouter.ai/v1"
+    },
+    {
+      "name": "OpenCSG（开放传神）",
+      "nameEn": "OpenCSG",
+      "quota": "Token 券：黑客松报名券第三方引官方 Q&A 称 ¥20、有效 3 个月；官方固定券额未直读",
+      "quotaEn": "Token voucher: third parties citing official Q&A say a hackathon signup voucher is worth ¥20 and valid for 3 months; the fixed amount was not read directly from the vendor",
+      "terms": "须注册 + 实名；报名截止 2027-01-08 18:00；官方固定券额未直读、以账号发放页到账为准；网传注册实名送 ¥30 经复核为校园行体验券、并非注册送",
+      "termsEn": "Registration and identity verification required; signup closes Jan 8, 2027, 18:00; the fixed voucher amount was not read directly from the vendor — check the credit shown in the account; the rumored ¥30 for registering and verifying was checked and found to be a campus-tour trial voucher, not a signup gift",
+      "note": "OpenAI 兼容 opencsg.com/aigateway/v1；实时 21 个模型，试用 deepseek-v4.1-flash-1214、glm-5.3-flash",
+      "noteEn": "OpenAI-compatible at opencsg.com/aigateway/v1; 21 live models, try deepseek-v4.1-flash-1214 and glm-5.3-flash",
+      "source": "https://opencsg.com/aigateway/v1"
     }
   ],
   "deadlines": [
     {
-      "date": "2027-01-01",
-      "item": "Sybil 全模型免费结束",
-      "itemEn": "Sybil: all-model free period ends",
-      "note": "至 2027-01-01 09:00 PT（北京时间 2027-01-02 01:00）；之后须套餐或 credits、无免费档",
-      "noteEn": "Through Jan 1, 2027, 09:00 PT; afterwards a plan or credits are required and there is no free tier",
-      "source": "https://api.hub.sybil.com/v1"
-    },
-    {
-      "date": "2027-01-01",
-      "item": "硅基流动 SiliconFlow 中国站旧 API Key 统一失效",
-      "itemEn": "SiliconFlow China: legacy API keys invalidated",
-      "note": "2026-12-09 20:00 前创建的旧版 Key 今日统一失效（仅 siliconflow.cn）；如仍在使用，今天新建并替换配置",
-      "noteEn": "Legacy keys created before Dec 9, 2026, 20:00 stop working today (siliconflow.cn only); if you still use one, create a new key and update your configs today",
+      "date": "2027-01-08",
+      "item": "OpenCSG 黑客松报名截止（Token 券）",
+      "itemEn": "OpenCSG hackathon signup closes (Token voucher)",
+      "note": "报名截止 2027-01-08 18:00；第三方引官方 Q&A 称报名券 ¥20、3 个月有效，官方固定数额未直读、以到账为准；须注册 + 实名",
+      "noteEn": "Signup closes Jan 8, 2027, 18:00; third parties citing official Q&A say the signup voucher is ¥20 and valid for 3 months — the fixed amount was not read directly from the vendor, so check the credit received; registration and identity verification required",
       "source": "https://github.com/289847729/free-ai-tokens"
     },
     {
