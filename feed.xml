@@ -6,7 +6,14 @@
     <atom:link href="https://dailytokenshow.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Free AI token offers, limited-time deals, price cuts and shutdowns — tracked daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AI Token Deals Daily — Jan 2, 2027</title>
+      <link>https://dailytokenshow.com/reports/2027-01-02/</link>
+      <guid isPermaLink="true">https://dailytokenshow.com/reports/2027-01-02/</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 GMT</pubDate>
+      <description>Sybil’s free period has ended, so do not treat its old list as free. Try WowRouter first today: 70 :free models, no card, and the vendor claims 1,000 requests/min with no daily cap — a good candidate for a primary backup. Arka offers a one-time 10M tokens that does not expire but has no permanent free tier; the OpenCSG signup voucher closes Jan 8 at 18:00 and requires identity verification. (3 expiring · 4 new · 7 shrunk)</description>
+    </item>
     <item>
       <title>AI Token Deals Daily — Jan 1, 2027</title>
       <link>https://dailytokenshow.com/reports/2027-01-01/</link>
